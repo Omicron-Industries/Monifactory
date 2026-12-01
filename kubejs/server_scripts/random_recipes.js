@@ -126,7 +126,7 @@ ServerEvents.recipes(event => {
         [400, 1600, "gtceu:gasoline"],
         [250, 1200, "gtceu:high_octane_gasoline"],
         [150, 900, "gtceu:jean_gasoline"],
-        [500, 2000, "gtceu:nitrobenzene"],
+        [250, 1200, "gtceu:nitrobenzene"],
         [150, 900, "gtceu:wither_gas"]
     ]
 
@@ -902,4 +902,19 @@ ServerEvents.recipes(event => {
         .outputFluids("gtceu:nitric_acid 1000")
         .duration(3 * GTValues.SECONDS)
         .EUt(GTValues.VA[GTValues.LV])
+  
+    // Move Nightvision Goggles to LV
+    event.remove({ output: "gtceu:nightvision_goggles" })
+    event.recipes.gtceu.shaped("gtceu:nightvision_goggles", [
+        "CSC",
+        "RBR",
+        "GDG"
+    ], {
+        C: "#gtceu:circuits/ulv",
+        S: "gtceu:steel_screw",
+        R: "gtceu:rubber_ring",
+        B: "gtceu:lv_sodium_battery",
+        G: "gtceu:glass_plate",
+        D: "#gtceu:tools/crafting_screwdrivers"
+    })
 })
