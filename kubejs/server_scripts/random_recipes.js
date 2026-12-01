@@ -902,7 +902,7 @@ ServerEvents.recipes(event => {
         .outputFluids("gtceu:nitric_acid 1000")
         .duration(3 * GTValues.SECONDS)
         .EUt(GTValues.VA[GTValues.LV])
-  
+
     // Move Nightvision Goggles to LV
     event.remove({ output: "gtceu:nightvision_goggles" })
     event.recipes.gtceu.shaped("gtceu:nightvision_goggles", [
