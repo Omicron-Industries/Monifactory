@@ -7,6 +7,11 @@
  */
 
 ItemEvents.tooltip((event) => {
+    // Same as AE2's icons amount
+    const SHOW_ROWS = 5;
+    // Max amount of rows visible without going offscreen on 1080p GUI scale 3
+    const SHOW_MORE_ROWS = 23;
+
     let rescale = function (num, shift, precision) {
         shift = 10 ** shift
         if (precision === 0) return Math.floor(num / shift).toString()
@@ -29,7 +34,7 @@ ItemEvents.tooltip((event) => {
         if (num < 1e7) return `${rescale(num, 6, 1)}M`
         if (num < 1e9) return `${rescale(num, 6, 0)}M`
         if (num < 1e10) return `${rescale(num, 9, 1)}G`
-        return `${rescale(num, 9, 3)}G`
+        return `${rescale(num, 9, 0)}G`
     };
 
     event.addAdvanced(
@@ -62,10 +67,7 @@ ItemEvents.tooltip((event) => {
             }
             pairs.sort((a, b) => b[1] - a[1]);
 
-            let amountToShow = Math.min(pairs.length, 5);
-            if (event.ctrl) {
-                amountToShow = pairs.length;
-            }
+            let amountToShow = Math.min(pairs.length, event.ctrl ? SHOW_MORE_ROWS : SHOW_ROWS);
 
             text.add(1, Text.gray("Contents:"));
 
@@ -92,11 +94,17 @@ ItemEvents.tooltip((event) => {
 
             let remaining = pairs.length - amountToShow;
             if (remaining > 0) {
-                text.add(amountToShow + 2, [
-                    Text.gray(` And ${remaining} more (hold [`),
-                    Text.white("Ctrl"),
-                    Text.gray("] to show all)"),
-                ]);
+                if (!event.ctrl) {
+                    text.add(amountToShow + 2, [
+                        Text.gray(` And ${remaining} more (hold [`),
+                        Text.white("Ctrl"),
+                        Text.gray("] to show more)"),
+                    ]);
+                } else {
+                    text.add(amountToShow + 2, [
+                        Text.gray(` And ${remaining} more`),
+                    ]);
+                }
             }
         },
     );
