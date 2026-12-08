@@ -597,5 +597,6 @@
     "material.gtceu.titanite_slurry": "Titanite Slurry",
     "material.gtceu.malachite_slurry": "Malachite Slurry",
     "material.gtceu.olivine_slurry": "Olivine Slurry",
-    "block.gtceu.battery_buffer.tooltip": "§cEach battery provides 2A input and 1A output!"
+    "block.gtceu.battery_buffer.tooltip": "§cEach battery provides 2A input and 1A output!",
+    "deprecated.gtceu.at_structure_change.tooltip_1": "§4Active Transformer structure will require a §cLapotronic Tungstensteel Casing\n§4for its central block as of the next major update!"
 }

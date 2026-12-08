@@ -14,7 +14,8 @@ let active_transformer_pattern = (definition) => FactoryBlockPattern.start()
     .where("X", Predicates.blocks(GTBlocks.HIGH_POWER_CASING.get())
         .setMinGlobalLimited(12)
         .or(ActiveTransformerMachine.getHatchPredicates()))
-    .where("C", Predicates.blocks("monilabs:lapotronic_tungstensteel_casing"))
+    .where("C", Predicates.blocks(GTBlocks.HIGH_POWER_CASING.get())
+        .or(Predicates.blocks("monilabs:lapotronic_tungstensteel_casing").setPreviewCount(1)))
     .build()
 
 // Set the pattern for Active Transformer

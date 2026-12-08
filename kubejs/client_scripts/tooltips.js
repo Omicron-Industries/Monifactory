@@ -255,6 +255,9 @@ ItemEvents.tooltip(tooltip => {
     // Battery Buffer tooltips
     tooltip.add(/gtceu:.*_battery_buffer_.*/, Text.translatable("block.gtceu.battery_buffer.tooltip"))
 
+    // AT structure change warning
+    tooltip.add("gtceu:active_transformer", Text.translatable("deprecated.gtceu.at_structure_change.tooltip_1"))
+
     // Tempad
     if (Platform.isLoaded("tempad")) {
         tooltip.add("tempad:tempad", Text.translatable("tempad.tempad.tooltip"))
