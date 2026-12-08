@@ -903,6 +903,10 @@ ServerEvents.recipes(event => {
         .duration(3 * GTValues.SECONDS)
         .EUt(GTValues.VA[GTValues.LV])
 
+    if(doCompacting) {
+        event.shapeless("9x minecraft:charcoal", ["gtceu:charcoal_block"]).id("kubejs:charcoal_block_decomposition")
+    }
+
     // Move Nightvision Goggles to LV
     event.remove({ output: "gtceu:nightvision_goggles" })
     event.recipes.gtceu.shaped("gtceu:nightvision_goggles", [

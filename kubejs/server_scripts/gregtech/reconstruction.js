@@ -30,6 +30,9 @@ ServerEvents.recipes(event => {
         ["gtceu:rubber_sapling", "thermal:rubberwood_sapling", GTValues.VA[GTValues.LV], "rubber_to_rubberwood"],
         ["#forge:dyes/red", "minecraft:sweet_berries", GTValues.VA[GTValues.LV], "sweet_berries"],
         ["minecraft:sweet_berries", "minecraft:glow_berries", GTValues.VA[GTValues.LV], "glow_berries"],
+        ["quark:obsidian_pressure_plate", "enderio:player_token", GTValues.VA[GTValues.LV], "player_token"],
+        ["minecraft:heavy_weighted_pressure_plate", "enderio:monster_token", GTValues.VA[GTValues.LV], "monster_token"],
+        ["minecraft:light_weighted_pressure_plate", "enderio:animal_token", GTValues.VA[GTValues.LV], "animal_token"],
     ]
 
     // Black Quartz
