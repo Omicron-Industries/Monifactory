@@ -103,6 +103,7 @@ ServerEvents.recipes(event => {
     // 1-Dodecene/Tetrapropylene, an monoalkene/alpha-olefin/oligomer
     event.recipes.gtceu.chemical_reactor("dodecene_from_propene")
         .notConsumableFluid("gtceu:titanium_tetrachloride")
+        .circuit(1)
         .inputFluids("gtceu:propene 4000")
         .outputFluids("gtceu:dodecene 1000")
         .duration(200)
@@ -110,6 +111,7 @@ ServerEvents.recipes(event => {
 
     event.recipes.gtceu.chemical_reactor("dodecene_from_ethylene")
         .notConsumableFluid("gtceu:titanium_tetrachloride")
+        .circuit(1)
         .inputFluids("gtceu:ethylene 6000")
         .outputFluids("gtceu:dodecene 1000")
         .duration(250)
@@ -117,6 +119,7 @@ ServerEvents.recipes(event => {
 
     event.recipes.gtceu.chemical_reactor("dodecene_from_butene")
         .notConsumableFluid("gtceu:titanium_tetrachloride")
+        .circuit(1)
         .inputFluids("gtceu:butene 3000")
         .outputFluids("gtceu:dodecene 1000")
         .duration(150)
