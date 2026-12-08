@@ -36,6 +36,8 @@ page and to reduce conflict and friction between everyone working on the
 project. Please read, understand, and do your best to follow them when
 contributing.
 
+Please make sure you are aware of our [AI policy](https://github.com/Omicron-Industries#ai-usage-policy) before contributing.
+
 ## Basics of Git ##
 
 Not to be confused with GitHub, which we use to host the main Monifactory repository, Git is a program that tracks file changes for us and makes collaboration easier
