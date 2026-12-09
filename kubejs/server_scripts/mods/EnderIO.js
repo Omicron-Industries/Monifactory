@@ -257,7 +257,7 @@ ServerEvents.recipes(event => {
                 }
             }
         })
-    
+
     event.custom(
         {
             "type": "enderio:enchanting",
