@@ -2125,7 +2125,7 @@
 		{
 			dependencies: ["34876F54406B6A04"]
 			description: [
-				"Now that you have a &3Baisc Steam Turbine&r, you'll need &9Steam&r to fuel it. The best way to make &9Steam&r is &bGregTech's&r &3Large Bronze Boiler&r. This is one of the first of many multiblocks you will build during your playthrough."
+				"Now that you have a &3Basic Steam Turbine&r, you'll need &9Steam&r to fuel it. The best way to make &9Steam&r is &bGregTech's&r &3Large Bronze Boiler&r. This is one of the first of many multiblocks you will build during your playthrough."
 				""
 				"If this craft seems quite expensive, thats because it is. However, it's definitely a worthwhile investment as the &3Large Bronze Boiler&r produces enough steam to power 12.5 &7LV&r &3Steam Turbines&r, giving you 12.5 &7LV&r amps of power to work with."
 				""
