@@ -1,4 +1,2 @@
-# Moni 0.14.0  is here
-*New Lapotronic Generator, complete rebalance of power generation, and more!  
-*Also comes with many fixes and performance enhancements.
-
+# Moni 0.14.1
+*Multiple fixes and some quest book improvemets.  
