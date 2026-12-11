@@ -917,7 +917,7 @@ ServerEvents.recipes(event => {
         .duration(64)
         .EUt(0.75 * GTValues.V[GTValues.LuV])
         .fusionStartEU(300000000)
-    
+
     if (doComplexProcessing) {
         event.remove({ id: "gtceu:distillery/distill_seed_oil_to_lubricant"})
         event.remove({ id: "gtceu:distillery/distill_fish_oil_to_lubricant"})
