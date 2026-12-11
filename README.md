@@ -41,7 +41,6 @@ Highlights include:
 - No Hostile Neural Networks for easy infinite resources
 - Monicoins can't be spent
 - Harder processing lines for Platinum and Naquadah
-- More focus on GregTech Power Generation
 
 Expert Mode is a modifier for Hard Mode, and takes things a step further by:
 
