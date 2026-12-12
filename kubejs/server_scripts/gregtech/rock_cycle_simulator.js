@@ -85,7 +85,7 @@ ServerEvents.recipes(event => {
     DimensionalRockCrushing("ad_astra", "glacio_stone", GTValues.VHA[GTValues.IV], "ad_astra:glacio")
     DimensionalRockCrushing("ad_astra", "permafrost", GTValues.VHA[GTValues.IV], "ad_astra:glacio")
 
-    // Missing Non-Dimension Locked Rock Breaker recipes 
+    // Missing Non-Dimension Locked Rock Breaker recipes
     RockBreaking("calcite", "minecraft:calcite", "minecraft:calcite", GTValues.VHA[GTValues.MV])
     RockBreaking("tuff", "minecraft:tuff", "minecraft:tuff", GTValues.VHA[GTValues.MV])
     RockBreaking("dusky_myalite", "quark:dusky_myalite", "quark:dusky_myalite", GTValues.VHA[GTValues.MV])
