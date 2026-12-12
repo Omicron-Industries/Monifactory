@@ -26,6 +26,14 @@ ServerEvents.recipes(event => {
             .duration(16)
             .EUt(EUt)
     }
+    function RockBreaking(id, input, output, EUt) {
+        event.recipes.gtceu.rock_breaker(`kubejs:${id}`)
+            .notConsumable(Item.of(input))
+            .itemOutputs(output)
+            .duration(16)
+            .EUt(EUt)
+            .adjacentFluids("minecraft:lava", "minecraft:water")
+    }
 
     RockCycle("stone", "minecraft:stone", "minecraft:stone", GTValues.VA[GTValues.ULV])
     RockCycle("cobble", "minecraft:cobblestone", "minecraft:cobblestone", GTValues.VA[GTValues.ULV])
@@ -76,4 +84,9 @@ ServerEvents.recipes(event => {
     DimensionalRockCrushing("ad_astra", "mercury_stone", GTValues.VHA[GTValues.EV], "ad_astra:mercury")
     DimensionalRockCrushing("ad_astra", "glacio_stone", GTValues.VHA[GTValues.IV], "ad_astra:glacio")
     DimensionalRockCrushing("ad_astra", "permafrost", GTValues.VHA[GTValues.IV], "ad_astra:glacio")
+
+    // Missing Non-Dimension Locked Rock Breaker recipes 
+    RockBreaking("calcite", "minecraft:calcite", "minecraft:calcite", GTValues.VHA[GTValues.MV])
+    RockBreaking("tuff", "minecraft:tuff", "minecraft:tuff", GTValues.VHA[GTValues.MV])
+    RockBreaking("dusky_myalite", "quark:dusky_myalite", "quark:dusky_myalite", GTValues.VHA[GTValues.MV])
 })
