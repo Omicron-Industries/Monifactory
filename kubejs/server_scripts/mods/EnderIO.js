@@ -206,20 +206,71 @@ ServerEvents.recipes(event => {
             }
         })
 
-    if (Platform.isLoaded("ulvcovm")) {
-        event.custom(
-            {
-                "type": "enderio:enchanting",
-                "cost_multiplier": 1,
-                "enchantment": "ensorcellation:reach",
-                "input": {
-                    "count": 1,
-                    "ingredient": {
-                        "item": "ulvcovm:ulv_robot_arm"
-                    }
+    event.custom(
+        {
+            "type": "enderio:enchanting",
+            "cost_multiplier": 1,
+            "enchantment": "ensorcellation:reach",
+            "input": {
+                "count": 1,
+                "ingredient": {
+                    "item": "gtceu:lv_robot_arm"
                 }
-            })
-    }
+            }
+        })
+
+    event.custom(
+        {
+            "type": "enderio:enchanting",
+            "cost_multiplier": 1,
+            "enchantment": "minecraft:swift_sneak",
+            "input": {
+                "count": 1,
+                "ingredient": {
+                    "item": "gtceu:lv_conveyor_module"
+                }
+            }
+        })
+
+    event.custom(
+        {
+            "type": "enderio:enchanting",
+            "cost_multiplier": 1,
+            "enchantment": "minecraft:binding_curse",
+            "input": {
+                "count": 1,
+                "ingredient": {
+                    "item": "minecraft:chain"
+                }
+            }
+        })
+
+    event.custom(
+        {
+            "type": "enderio:enchanting",
+            "cost_multiplier": 1,
+            "enchantment": "minecraft:vanishing_curse",
+            "input": {
+                "count": 1,
+                "ingredient": {
+                    "item": "minecraft:bucket"
+                }
+            }
+        })
+
+    event.custom(
+        {
+            "type": "enderio:enchanting",
+            "cost_multiplier": 1,
+            "enchantment": "cofh_core:holding",
+            "input": {
+                "count": 16,
+                "ingredient": {
+                    "item": "minecraft:chest"
+                }
+            }
+        })
+
 
     // Yeta Wrench
     event.remove({ output: ["enderio:yeta_wrench"] })
