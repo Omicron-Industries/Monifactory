@@ -894,14 +894,13 @@ ServerEvents.recipes(event => {
         L: "gtceu:hp_steam_liquid_boiler"
     }).addMaterialInfo()
 
-    // Alternate nitric acid route via acid-salt displacement
-    event.recipes.gtceu.chemical_reactor("nitric_acid_from_saltpeter")
+    // Key recipe to HM platline that exists in all modes
+    event.recipes.gtceu.chemical_bath("saltpeter_to_potassium_bisulfate")
         .itemInputs("5x gtceu:saltpeter_dust")
         .inputFluids("gtceu:sulfuric_acid 1000")
         .itemOutputs("7x gtceu:potassium_bisulfate_dust")
         .outputFluids("gtceu:nitric_acid 1000")
-        .duration(3 * GTValues.SECONDS)
-        .EUt(GTValues.VA[GTValues.LV])
+        .duration(60).EUt(GTValues.VA[GTValues.LV])
 
     if(doCompacting) {
         event.shapeless("9x minecraft:charcoal", ["gtceu:charcoal_block"]).id("kubejs:charcoal_block_decomposition")

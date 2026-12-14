@@ -85,13 +85,6 @@ if (doHarderProcessing) {
             .outputFluids("gtceu:hydrochloric_acid 1000")
             .duration(60).EUt(GTValues.VA[GTValues.LV])
 
-        event.recipes.gtceu.chemical_bath("saltpeter_to_potassium_bisulfate")
-            .itemInputs("5x gtceu:saltpeter_dust")
-            .inputFluids("gtceu:sulfuric_acid 1000")
-            .itemOutputs("7x gtceu:potassium_bisulfate_dust")
-            .outputFluids("gtceu:nitric_acid 1000")
-            .duration(60).EUt(GTValues.VA[GTValues.LV])
-
         event.recipes.gtceu.chemical_reactor("potassium_bisulfate_to_potassium_pyrosulfate")
             .itemInputs("14x gtceu:potassium_bisulfate_dust")
             .itemOutputs("11x gtceu:potassium_pyrosulfate_dust")
