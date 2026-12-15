@@ -37,9 +37,9 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VA[GTValues.IV])
 
     const wafers = [
-        ["gtceu:", "naquadah_wafer"],
-        ["gtceu:", "neutronium_wafer"],
-        ["kubejs:", "null_wafer"]
+        ["gtceu:", "naquadah_wafer", 480],
+        ["gtceu:", "neutronium_wafer", 240],
+        ["kubejs:", "null_wafer", 120]
     ]
 
     wafers.forEach((wafer, index) => {
@@ -47,7 +47,7 @@ ServerEvents.recipes(event => {
             .itemInputs(wafer[0] + wafer[1], "4x gtceu:gold_foil", "4x gtceu:graphene_dust", "2x gtceu:cobalt_dust", "1x kubejs:crystal_seeds")
             .inputFluids("gtceu:nichrome 288")
             .itemOutputs("kubejs:nanotube_substrate")
-            .duration(480)
+            .duration(wafer[2])
             .EUt(GTValues.VA[GTValues.ZPM])
             .cleanroom(CleanroomType.CLEANROOM)
     })
