@@ -48,13 +48,15 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VHA[GTValues.LV])
         .duration(200)
 
-    // Nerfed Ender Air distillation - less Tritium
+    // Tweak Liquid Ender Air distillation
+    // Less Tritium, swaps some Nitrogen Dioxide for more Radon
     event.recipes.gtceu.distillation_tower("distill_liquid_ender_air")
         .inputFluids("gtceu:liquid_ender_air 200000")
-        .outputFluids("gtceu:nitrogen_dioxide 128000", "gtceu:deuterium 50000", "gtceu:helium 15000", "gtceu:tritium 4000", "gtceu:krypton 1000", "gtceu:xenon 1000", "gtceu:radon 1000")
+        .outputFluids("gtceu:nitrogen_dioxide 125000", "gtceu:deuterium 50000", "gtceu:helium 15000", "gtceu:radon 4000", "gtceu:tritium 4000", "gtceu:krypton 1000", "gtceu:xenon 1000")
         .chancedOutput("gtceu:ender_pearl_dust", 1000, 0)
         .EUt(GTValues.VA[GTValues.IV])
         .duration(100 * 20)
+        .disableDistilleryRecipes(true)
 
     // Netherrack
     event.recipes.gtceu.chemical_reactor("dust_to_netherrack")
@@ -320,7 +322,7 @@ ServerEvents.recipes(event => {
     event.recipes.gtceu.electrolyzer("radium_salt_to_radium_and_salt")
         .itemInputs("kubejs:radium_salt")
         .itemOutputs("gtceu:rock_salt_dust")
-        .outputFluids(Fluid.of("gtceu:radon", 125))
+        .outputFluids(Fluid.of("gtceu:radon", 375))
         .circuit(1)
         .duration(150)
         .EUt(2000)
