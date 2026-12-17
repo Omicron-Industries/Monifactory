@@ -13,7 +13,7 @@
   - [Setting up a dev environment](#setting-up-a-dev-environment)
 - [Localization](#localization)
 - [Things to Watch Out For](#things-to-watch-out-for)
-  - [Questbook Highlighting](#questbook-highlighting)
+  - [Questbook Formatting Guidelines](#questbook-formatting-guidelines)
   - [Config Overrides](#config-overrides)
   - [KubeJS Style Guide](#kubejs-style-guide)
   - [Asset \& Data folder Organization](#asset--data-folder-organization)
@@ -206,7 +206,7 @@ KubeJS offers a feature to automatically load resource packs & datapacks put int
 1. Avoid sub-folders that aren't strictly necessary! For example, the Sculk Energy Core item models should not go into `kubejs/assets/kubejs/models/item/sculk_energy_cores` or similar, they just go into `kubejs/assets/kubejs/models/item`. This may result in folders with many files in them! That is okay. The one exception to this rule are the contents of `kubejs/assets/kubejs/textures`.
 2. Keep large lang files organized! one example of where this is necessary is `kubejs/assets/lang/gtceu/en_us.json`. Categories are separated and labelled as best as can be done without comments since JSON has no capacity for them. If you need to add to a large lang file, _find the relevant category and add to the bottom of it_, following the spacing established by other members of that category.
 3. Do not include any redundant lang file entries! One thing that used to be a common practice was to copy mods' entire lang files into the directory used to override mods' internal resource packs and _only changing the relevant entries_. This clogs up things with large amounts of useless information.
-4. Do not leave any unused files or assets in these folders! One example is how there used to be an entire suite of Draconic Evolution-themed casings before the theming was switched to the Deep Dark instead. Those unused assets were left in the folder for _months_ after the switch. Debug assets such as those in `kubejs\assets\kubejs\textures\block\debug` are exempt.
+4. Do not leave any unused files or assets in these folders! One example is how there used to be an entire suite of Draconic Evolution-themed casings before the theming was switched to the Deep Dark instead. Those unused assets were left in the folder for _months_ after the switch. Debug assets such as those in `kubejs/assets/kubejs/textures/block/debug` are exempt.
 
 ## Optional Compats ##
 Optional Compatibilities for mods should be balanced so that they fit naturally in the modpack's progression without overshadowing existing options. For example, an optional compatibility should not have wireless be unlocked before it's possible in the base modpack. Optional Compatibilities serve to extend and add additional options, not replace.
@@ -227,18 +227,18 @@ For assisting in pack development, several systems have been implemented in Kube
 Part of the process for developing a modpack involves removing certain parts of some mods that aren't needed or wanted in the pack. There are several different objects that may need hiding and removal as a part of this - items, fluids, recipes, and tags.
 Nukelists hide and remove recipes that involve a certain item or fluid, as well as removing all tags from that item.
 
-For adding an item to the nukelist, add the item's resource location or a regex matching that item's resource location to the definition of `global.itemNukeList` in [item.js](kubejs\startup_scripts\nukeLists\item.js).
+For adding an item to the nukelist, add the item's resource location or a regex matching that item's resource location to the definition of `global.itemNukeList` in [item.js](kubejs/startup_scripts/nukeLists/item.js).
 
-For adding a fluid to the nukelist, add the fluid's resource location or a regex matching that fluid's resource location to the definition of `global.fluidNukeList` in [fluid.js](kubejs\startup_scripts\nukeLists\fluid.js). This will also perform the equivalent operations as if the fluid's bucket were added to the item nukelist.
+For adding a fluid to the nukelist, add the fluid's resource location or a regex matching that fluid's resource location to the definition of `global.fluidNukeList` in [fluid.js](kubejs/startup_scripts/nukeLists/fluid.js). This will also perform the equivalent operations as if the fluid's bucket were added to the item nukelist.
 
 ## Deprecation Pipeline ##
 As this modpack updates over time, players will want to port their saves to newer releases. In some updates, however, certain objects may have their resource locations altered or be removed from the game entirely. Without use of the DataFixerUpper (DFU) library, this results in those objects disappearing from the save, causing the player to lose the object without recourse or refund.
 
 The Deprecation Pipeline acts as a "safety net" for certain cases of this type of issue. When properly configured, it creates a new, hidden, and otherwise unobtainable object with the same resource location as the removed object. This new object can then be used an in-game analog of a refund or exchange. The process of performing this refund or exchange is listed on the object's tooltip, and typically involves putting it in the crafting table or a GregTech machine.
 
-This process can be performed for items, fluids, and blocks. New deprecation entries should be put [deprecations.js](kubejs\startup_scripts\deprecations.js), and deprecation entries should be removed two minor versions after they are created.
+This process can be performed for items, fluids, and blocks. New deprecation entries should be put [deprecations.js](kubejs/startup_scripts/deprecations.js), and deprecation entries should be removed two minor versions after they are created.
 
 ## Tiered recipe generation ##
-In GregTech, there are many cases of recipes that are highly similar to one another, but with minor differences in the inputs such as the type of plastic or rubber used, or the tier and quantity of circuit component consumed. The [Tiered Recipe Generator](kubejs\server_scripts\gregtech\tiered_recipes.js) offers a way to generate these types of recipes by copying existing recipes, then performing small modifications before registering the new recipe.
+In GregTech, there are many cases of recipes that are highly similar to one another, but with minor differences in the inputs such as the type of plastic or rubber used, or the tier and quantity of circuit component consumed. The [Tiered Recipe Generator](kubejs/server_scripts/gregtech/tiered_recipes.js) offers a way to generate these types of recipes by copying existing recipes, then performing small modifications before registering the new recipe.
 
 This file also makes use of TypeScript to enforce strict typing. It is easily the most complicated KubeJS file, and beginners are recommended to avoid it.
