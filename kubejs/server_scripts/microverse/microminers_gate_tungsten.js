@@ -23,5 +23,8 @@ GTCEuServerEvents.oreVeins(event => {
             .withBlock(GTMaterials.Tungstate, 2, 35, 55)
             .withBlock(GTMaterials.Lithium, 1, 20, 40)
         )
+        vein.surfaceIndicatorGenerator(generator => generator
+            .surfaceRock(GTMaterials.Lithium)
+        )
     })
 })
