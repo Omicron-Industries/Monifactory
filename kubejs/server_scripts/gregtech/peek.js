@@ -34,7 +34,7 @@ ServerEvents.recipes(event => {
     // This recipe voids 2 H2O to conform to the 2 fluid output limitation of singleblock chem reactor recipes
     event.recipes.gtceu.chemical_reactor("nitrous_acid_disproportionation")
         .inputFluids("gtceu:nitrous_acid 3000", "minecraft:water 1000")
-        .outputFluids("gtceu:nitric_oxide 2000", "gtceu:nitric_acid")
+        .outputFluids("gtceu:nitric_oxide 2000", "gtceu:nitric_acid 1000")
         .duration(0.8 * GTValues.SECONDS)
         .EUt(GTValues.VA[GTValues.ULV])
 
