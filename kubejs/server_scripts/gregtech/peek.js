@@ -33,7 +33,7 @@ ServerEvents.recipes(event => {
 
     event.recipes.gtceu.chemical_reactor("nitrous_acid_disproportionation")
         .inputFluids("gtceu:nitrous_acid 3000", "minecraft:water 1000")
-        .outputFluids("gtceu:nitric_oxide 2000", "gtceu:nitric_acid", "minecraft:water 2000")
+        .outputFluids("gtceu:nitric_oxide 2000", "gtceu:nitric_acid")
         .duration(0.8 * GTValues.SECONDS)
         .EUt(GTValues.VA[GTValues.ULV])
 
