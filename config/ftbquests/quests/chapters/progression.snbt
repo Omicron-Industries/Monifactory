@@ -570,7 +570,10 @@
 			y: -8.5d
 		}
 		{
-			dependencies: ["6ABF927014F8B79D"]
+			dependencies: [
+				"6ABF927014F8B79D"
+				"08C1BBB4754D2251"
+			]
 			description: ["Flying faster is nice."]
 			disable_toast: true
 			id: "7B1D349ADD9D1140"
@@ -579,6 +582,7 @@
 				item: "kubejs:moni_quarter"
 				type: "item"
 			}]
+			size: 1.0d
 			tasks: [{
 				id: "201BBD5AAF78AE0C"
 				item: {
@@ -606,6 +610,7 @@
 				type: "item"
 			}]
 			shape: "square"
+			size: 1.0d
 			tasks: [{
 				id: "7F66940735049C04"
 				item: {
@@ -1044,7 +1049,6 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.0d
 			subtitle: "Pick-n-Place"
 			tasks: [{
 				id: "7E8AC4BB3E3E0461"
@@ -1056,7 +1060,10 @@
 			y: -7.0d
 		}
 		{
-			dependencies: ["73F8EA8E7DCC94E9"]
+			dependencies: [
+				"73F8EA8E7DCC94E9"
+				"3650EF39B5AB4A7D"
+			]
 			description: [
 				"While &7LV&r &6Integrated Circuits&r might not seem easier to mass produce than &6Electronic Circuits&r, they're required to produce the &6Advanced Integrated Circuit&r, your first &6HV&r circuit."
 				""

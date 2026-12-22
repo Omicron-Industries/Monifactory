@@ -5,7 +5,7 @@
 	group: "0D5BFFD0A5E49312"
 	icon: "gtceu:machine_controller_cover"
 	id: "2CC78B1B195CC550"
-	order_index: 4
+	order_index: 3
 	quest_links: [{
 		id: "7DBAA4D913BF72B7"
 		linked_quest: "42DB312E05F7A2FE"

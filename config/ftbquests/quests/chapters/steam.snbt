@@ -282,7 +282,6 @@
 				""
 				"&6Wrought Iron&f is obtained simply by &esmelting Iron a second time&f. It has more durability than Iron, so it is better for making tools, but &cdo not convert your entire Iron supply over to Wrought Iron&f. The two materials are not interchangeable and you'll need Iron or Wrought Iron as demanded by various recipes."
 			]
-			hide_until_deps_complete: true
 			icon: "gtceu:wrought_iron_ingot"
 			id: "7F41F6FD59E77410"
 			rewards: [{
@@ -1123,7 +1122,11 @@
 			y: 0.6d
 		}
 		{
-			dependencies: ["5F0354B89C3A3E31"]
+			dependencies: [
+				"5F0354B89C3A3E31"
+				"261D2F3B1F2162D0"
+				"134AD7825E3324B4"
+			]
 			description: [
 				"This pack has &aSnad&r, which is simply a sand-like block that instantly grows sugar cane/cactus on top of it when it receives either a block update or a redstone update."
 				""

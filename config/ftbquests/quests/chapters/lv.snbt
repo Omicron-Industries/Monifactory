@@ -30,14 +30,7 @@
 		}
 	]
 	order_index: 2
-	quest_links: [{
-		id: "1C5CEAA15B04F2FA"
-		linked_quest: "34876F54406B6A04"
-		shape: "hexagon"
-		size: 1.5d
-		x: -15.0d
-		y: 4.0d
-	}]
+	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["6AE36CD4F39DAB08"]
@@ -101,7 +94,7 @@
 		{
 			dependencies: [
 				"18F01BB67968C209"
-				"6AE36CD4F39DAB08"
+				"4A5CC6210FCEC075"
 			]
 			description: [
 				"&6Nickel&r comes from several different ores, including &6Pentlandite&r and &6Garnierite&r, but they're all found in the same vein."
@@ -111,6 +104,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "3F6EDC2481D5877F"
+			min_required_dependencies: 2
 			rewards: [{
 				id: "7502BCDFFE6C0499"
 				item: "kubejs:moni_nickel"
@@ -174,7 +168,9 @@
 				""
 				"This material is frequently used in electronics and digital equipment."
 			]
+			hide_until_deps_visible: true
 			id: "025543EDB0A4AC22"
+			min_required_dependencies: 2
 			rewards: [{
 				id: "2E05259B781807C7"
 				item: "kubejs:moni_nickel"
@@ -299,7 +295,6 @@
 				""
 				"For now, you need 16 coils for the &3Electric Blast Furnace&r and 16 for the &3Pyrolyse Oven&r. That totals to 176 Copper, 128 Nickel, 32 Tin, and 16 Iron."
 			]
-			hide_until_deps_complete: true
 			id: "4CD6C60CBEFFA317"
 			rewards: [{
 				id: "3E688257A7E030CE"
@@ -563,7 +558,7 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
 					id: "50E21C8C3D4281DD"
@@ -915,7 +910,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			tasks: [{
-				count: 4L
+				count: 16L
 				id: "3D101C5A37D60C7B"
 				item: {
 					Count: 1
@@ -962,26 +957,7 @@
 			size: 1.75d
 			tasks: [{
 				id: "66AA5196AB4CE480"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "gtceu:lv_battery_buffer_4x"
-							}
-							{
-								Count: 1b
-								id: "gtceu:lv_battery_buffer_8x"
-							}
-							{
-								Count: 1b
-								id: "gtceu:lv_battery_buffer_16x"
-							}
-						]
-					}
-				}
+				item: "gtceu:lv_battery_buffer_16x"
 				type: "item"
 			}]
 			title: "Battery Buffers"
@@ -1100,7 +1076,10 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["34876F54406B6A04"]
+			dependencies: [
+				"34876F54406B6A04"
+				"01F20269FEB12684"
+			]
 			dependency_requirement: "one_completed"
 			description: [
 				"Unlike &aRF power&r, which is safe to transport with &bPipez&r, &aEU power &erequires caution&r. Without proper attention, it is possible that your expensive wires, cables, or machines could be destroyed."
@@ -1125,7 +1104,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["34876F54406B6A04"]
+			dependencies: [
+				"34876F54406B6A04"
+				"01F20269FEB12684"
+			]
 			dependency_requirement: "one_completed"
 			description: [
 				"Unlike &aRF power&r, which is safe to transport with &bPipez&r, &aEU power &erequires caution&r. Without proper attention, it is possible that your expensive wires, cables, or machines could be destroyed."
@@ -1212,6 +1194,7 @@
 				""
 				"&2Polarizer recipes in Moni go up to ZPM."
 			]
+			hide_until_deps_visible: true
 			icon: "gtceu:lv_polarizer"
 			id: "19233A97579E0BDD"
 			rewards: [{
@@ -1232,7 +1215,7 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["1A30472430354F1E"]
+			dependencies: ["4A5CC6210FCEC075"]
 			description: [
 				"A &6Programmed Circuit&r is an item used to configure machines. In essence, they tell a machine what to make if there's multiple things it could make from a certain input."
 				""
@@ -1246,7 +1229,6 @@
 				""
 				"- When you're sure that the items you put into a machine won't have any conflicts, you can put &emultiple circuit configs&r into a machine, and it will be able to handle recipes which call for any of those configs. This is useful for machines such as the &3Alloy Blast Smelter&r, but you won't encounter that for a while."
 			]
-			hide_until_deps_complete: true
 			icon: {
 				Count: 1
 				id: "gtceu:programmed_circuit"
@@ -1287,6 +1269,7 @@
 				""
 				"You will need it later on to craft &6Lenses&r."
 			]
+			hide_until_deps_visible: true
 			icon: "gtceu:lv_lathe"
 			id: "2A84013C14085C7B"
 			rewards: [{
@@ -1658,6 +1641,7 @@
 		{
 			dependencies: ["4A5CC6210FCEC075"]
 			description: ["&9Pressing the second tab in any given machine's GUI will open up a view showing the machine and any blocks it is touching.&r From there, you can click on a side of the machine and easily add, edit and remove &acovers&r, and configure if the machine should &3automatically output&r and which side it should output to. "]
+			hide_dependency_lines: true
 			icon: "minecraft:hopper"
 			id: "431BB650AC492C84"
 			size: 1.25d
@@ -1677,7 +1661,6 @@
 				""
 				"With over 20 uses for each tier of machine hull, you'll want to make a lot of these."
 			]
-			hide_until_deps_complete: true
 			hide_until_deps_visible: false
 			id: "604CCBE824D03A74"
 			shape: "hexagon"
@@ -1704,7 +1687,6 @@
 				""
 				"Always be on the lookout for &ebetter recipes&r! &6Fine Annealed Copper Wire&r doubles your yield, and &9Polyethylene&r unlocks a few more efficient recipes."
 			]
-			hide_until_deps_complete: true
 			id: "591A1B8B279DFCC9"
 			rewards: [{
 				id: "1FB54E4EC1F36941"
@@ -1777,6 +1759,7 @@
 				""
 				"This ore processing route offers a good combination of byproducts without taking too much time to process ores."
 			]
+			hide_until_deps_complete: true
 			icon: "gtceu:small_gallium_dust"
 			id: "61AD3760E271B431"
 			shape: "square"
@@ -1853,7 +1836,7 @@
 		{
 			dependencies: [
 				"591A1B8B279DFCC9"
-				"1F8B22B403FF3BF4"
+				"395AC1C2A4CCF75A"
 			]
 			description: [
 				"Your first &6Tier Two Circuits&r will require three &6Tier One Circuits&r plus two &6Diodes&r."
@@ -1876,32 +1859,6 @@
 			title: "&2The First Tier Two Circuits"
 			x: 18.0d
 			y: 7.0d
-		}
-		{
-			dependencies: ["4A5CC6210FCEC075"]
-			description: [
-				"&n&9Monifactory&r&r shares an official Discord server with the other projects under Omicron Industries, which serves as a useful community resource."
-				""
-				"On the server, there are flowcharts and guides to help you with many parts of the pack accessible via the server's helpful bot, development announcements and more are available in the &n#announcements&r channel, and the community helps with tech support questions, and investigates possible bug reports."
-				""
-				"You can also chat with many fellow players there if you like, who are largely willing to help with general questions one might have."
-				"{@pagebreak}"
-				"[\"\",{\"text\":\"To join the server, you can use the button on the Main Menu to go to the join URL, or if you're not into Discord you can find other projects from Omicron Industries, on \"},{\"color\":\"blue\",\"underlined\":true,\"text\":\"this\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://github.com/Omicron-Industries\"}},{\"text\":\" GitHub page.\"}]"
-				""
-				"[\"\",{\"text\":\"Issue tracking and development is handled on the respective GitHub project repositories. The repository for this pack is \"},{\"color\":\"blue\",\"underlined\":true,\"text\":\"here\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://github.com/Omicron-Industries/Monifactory\"}},{\"text\":\".\"}]"
-			]
-			disable_toast: true
-			icon: "minecraft:writable_book"
-			id: "7A655F187A603B31"
-			optional: true
-			subtitle: "what's a voltage? can I eat it?"
-			tasks: [{
-				id: "37430A5318795D98"
-				type: "checkmark"
-			}]
-			title: "Discord and GitHub"
-			x: -18.75d
-			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -1937,35 +1894,6 @@
 			}]
 			x: 15.0d
 			y: -4.0d
-		}
-		{
-			dependencies: [
-				"0C697B8E7CDAEC6F"
-				"5BB82E4AF0D1585A"
-			]
-			id: "0AEDD7FBCEB92B14"
-			shape: "hexagon"
-			size: 1.75d
-			tasks: [{
-				id: "4FE6DC88CD069015"
-				item: "gtceu:phenolic_circuit_board"
-				type: "item"
-			}]
-			x: 15.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["0AEDD7FBCEB92B14"]
-			id: "1F8B22B403FF3BF4"
-			shape: "hexagon"
-			size: 1.75d
-			tasks: [{
-				id: "629FB7C8EDC66070"
-				item: "gtceu:phenolic_printed_circuit_board"
-				type: "item"
-			}]
-			x: 18.0d
-			y: 4.0d
 		}
 		{
 			dependencies: ["2861BA7C235C52A3"]
@@ -2024,19 +1952,6 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["6AE36CD4F39DAB08"]
-			id: "2A958C5C49C46C73"
-			shape: "diamond"
-			size: 1.5d
-			tasks: [{
-				id: "1266A5C99EEBD2E1"
-				item: "gtceu:lv_sifter"
-				type: "item"
-			}]
-			x: 3.5d
 			y: 9.0d
 		}
 		{
@@ -2240,32 +2155,6 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["6AE36CD4F39DAB08"]
-			id: "192A84CB14E7B226"
-			shape: "hexagon"
-			size: 1.75d
-			tasks: [{
-				id: "6B91080ADABA12BF"
-				item: "gtceu:lv_distillery"
-				type: "item"
-			}]
-			x: 9.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["6AE36CD4F39DAB08"]
-			id: "5BB82E4AF0D1585A"
-			shape: "hexagon"
-			size: 1.75d
-			tasks: [{
-				id: "277552B4F535F325"
-				item: "gtceu:lv_chemical_reactor"
-				type: "item"
-			}]
-			x: 9.0d
-			y: 1.0d
-		}
-		{
 			dependencies: [
 				"6FE99EDDC6223F2E"
 				"305E9DAD85B780C5"
@@ -2297,7 +2186,7 @@
 		{
 			dependencies: [
 				"4A71B5E2F4DBAD29"
-				"192A84CB14E7B226"
+				"214A7C23DD633DA8"
 			]
 			id: "39D77F4BAC51B040"
 			shape: "hexagon"
@@ -2313,7 +2202,7 @@
 		{
 			dependencies: [
 				"39D77F4BAC51B040"
-				"5BB82E4AF0D1585A"
+				"3EB45B47E4984F8F"
 			]
 			id: "79A2DE48372DBA9E"
 			shape: "hexagon"
@@ -2426,47 +2315,6 @@
 			y: 9.0d
 		}
 		{
-			dependencies: ["3054D3CE8F49AB20"]
-			description: [
-				"All this &9Phenol&r needed for MV circuits and all the &6Steel&r needed for everything else may be putting stress onto your coal supply, so it may be worth looking into building a &9Greenhouse&r, and converting &6Wood&r into &6Charcoal&r to help solve the issue."
-				""
-				"Providing it with &6Fertilizer&r will significantly increase its output."
-			]
-			id: "3A71D736AE5C17E2"
-			rewards: [{
-				id: "1FE4BFEFDB4C34FC"
-				item: "kubejs:moni_quarter"
-				type: "item"
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tasks: [{
-				id: "64DDAB8716E84F19"
-				item: "gtceu:greenhouse"
-				type: "item"
-			}]
-			title: "&9Infiniter Wood"
-			x: 20.5d
-			y: 6.0d
-		}
-		{
-			dependencies: ["3054D3CE8F49AB20"]
-			description: ["Now that you have some &6MV circuits&r, you can make a &6Factory Augment&r that lets you &2smelt multiple items at once&r with your furnaces!"]
-			id: "6DAA25CA26AE05E9"
-			optional: true
-			shape: "square"
-			size: 1.25d
-			subtitle: "Multi smelter, sort of!"
-			tasks: [{
-				id: "530D4E4EF55BAC5F"
-				item: "ironfurnaces:augment_factory"
-				type: "item"
-			}]
-			title: "Factory Augment"
-			x: 20.5d
-			y: 8.0d
-		}
-		{
 			dependencies: ["500E619D568C07C2"]
 			description: ["&6Annealed Copper&r is made &2in an Arc Furnace&r by treating &6Copper&r with &9Oxygen&r. It has less power loss than regular Copper when used as a cable, and is also required for more advanced electronic components."]
 			id: "6C8DE5DC18CDADF0"
@@ -2486,6 +2334,276 @@
 			title: "Annealed Copper"
 			x: 12.0d
 			y: 7.0d
+		}
+		{
+			dependencies: ["6AE36CD4F39DAB08"]
+			description: [
+				"&2The Sifter gets you Flawless and Exquisite Gems from Crushed Purified Gem Ores. Overall it results in a higher yield."
+				""
+				"&2You will need small quantities of Flawless Emeralds for MV Emitter and Sensor components."
+			]
+			icon: "gtceu:lv_sifter"
+			id: "65EFE1DB7ABC3C88"
+			rewards: [{
+				id: "617C877272B12E92"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "6BF132C19FB31360"
+				item: "gtceu:lv_sifter"
+				title: "Sifter"
+				type: "item"
+			}]
+			title: "&2Sifter"
+			x: 3.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"0C697B8E7CDAEC6F"
+				"3EB45B47E4984F8F"
+			]
+			description: [
+				"&9Phenol&r is produced as a byproduct from burning &6Coal&r or &6Logs&r in a &3Pyrolyse Oven&r."
+				""
+				"These boards will enable crafting the next tier of circuits."
+			]
+			id: "660995F3592FD8FA"
+			rewards: [{
+				id: "032A3C91CBA416C5"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "73D53CF1F83FDD22"
+				item: "gtceu:phenolic_circuit_board"
+				type: "item"
+			}]
+			x: 15.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["660995F3592FD8FA"]
+			description: [
+				"&6Phenolic Substrates&r need to be turned into &6Circuit Boards&r with &6Silver&r before being usable in Circuit production."
+				""
+				"&9Sodium Persulfate&r and &9Iron III Chloride&r can be annoying to get right now, but using them in making Circuit Boards will reduce the amount of Silver required by 4 times."
+			]
+			id: "395AC1C2A4CCF75A"
+			rewards: [{
+				id: "72622F485A83F98A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "6208B3ED1FAF93D1"
+				item: "gtceu:phenolic_printed_circuit_board"
+				type: "item"
+			}]
+			title: "Good Circuit Boards"
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6AE36CD4F39DAB08"]
+			description: [
+				"If you are distilling Ethanol, you now need an MV Distillery."
+				""
+				"&rThe &3Distillery&r is a single-block machine which only outputs one distillate out of several and &cdiscards&r the rest. You can use this now to get &9Ethanol&r from &9Biomass&r, or to selectively distill &9Oil&r in multiple steps to &9Ethylene&r. Its advantage over the full Tower, apart from cost, is its &9energy efficiency&r. Therefore, it is recommended for fluids with only one useful output, like &9Biomass&r, &9Diluted Sulfuric Acid&r, and &9Diluted Hydrochloric Acid&r."
+				""
+				"However, the Distillation Tower is recommended for advanced chemistry, as most things have more than one important output: &9Fermented Biomass&r, &9Charcoal Byproducts&r from your &3Pyrolyse Oven&r, and the entire line of petrochemicals from &9Oil&r, to name a few."
+				""
+				"You're going to need it soon!"
+			]
+			icon: "gtceu:lv_distillery"
+			id: "214A7C23DD633DA8"
+			rewards: [{
+				id: "53CFBE1BB117FD82"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "11147C0F1C885D28"
+				item: "gtceu:lv_distillery"
+				title: "LV, MV, or HV Distillery"
+				type: "item"
+			}]
+			title: "&2Distillery"
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["09C0CDC1DFA7842D"]
+			description: [
+				"Petrochemistry is the category of organic chemistry pertaining to petroleum, otherwise known as &9Oil&r."
+				""
+				"&bGregTech&r's petrochemistry may seem daunting at first, given the sheer number of chemicals and processing options, but it's actually easier to get into than you think."
+				"{@pagebreak}"
+				"Oil is the starting point, and can be found in several variants which you can pump from finite natural wells in the Overworld, as well as coming renewably from &6Oilsands Ore&r and &6Soul Sand&r, and directly in liquid form from a &3Fluid Rig&r."
+				""
+				"&2The Fluid Rig can also harvest Raw Oil, Heavy Oil, and Light Oil depending on your fluid vein. All 4 oils give different ratios when distilled, so the best oil for you depends on your circumstance.&r "
+				"{@pagebreak}"
+				"Start off by distilling the Oil. This will result in &9Sulfuric Heavy Fuel&r, &9Sulfuric Light Fuel&r, &9Sulfuric Naphtha&r, and/or &9Sulfuric Gas&r."
+				""
+				"These will all need to be hydrodesulfurized using &9Hydrogen&r in a &3Chemical Reactor&r, which produces the non-Sulfuric versions."
+				"{@pagebreak}"
+				"All of these products are useful, so figure out how you want to store the variety and large quantities of fluids."
+				""
+				"The upcoming quests will guide you through the basics of petrochemistry. Once you've mastered that, feel free to explore further."
+			]
+			icon: "gtceu:oil_bucket"
+			id: "28BA23C2C661EA80"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "496EA0B6D4C674D6"
+					item: "gtceu:oil_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "76F1FFD502D3B8E7"
+					item: "gtceu:oil_heavy_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0AFAF1BD2AD55A92"
+					item: "gtceu:oil_medium_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2164C80ADD67DFF3"
+					item: "gtceu:oil_light_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2155FE2E9843AF17"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "Navigating Petrochem"
+			x: 13.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3EB45B47E4984F8F"]
+			description: [
+				"Your &3Chemical Reactors&r will be making a lot of different fluids. You'll need to manage the logistics of routing and storing all the different fluids you're automating."
+				""
+				"Wherever possible, having one Chemical Reactor output directly into another machine that needs its output chemical saves you from having to figure out additional storage and routing. &aFluid Filters&r and &aPump covers&r are very useful for moving fluids around a compact processing pipeline."
+				""
+				"But what about the final output fluids that you need elsewhere?"
+				"{@pagebreak}"
+				"One option is to use the output tanks of the Chemical Reactors as a small storage buffer, letting it back up and stop crafting automatically. A &aStorage Bus&r on the machine will expose the fluid to your ME Network. Whenever you need some of this fluid, your AE2 system will pull the needed fluid out and the machine will resume processing."
+				""
+				"There's some catches with this approach though. First is that a &aStorage Bus&r is bidirectional by default. You will want to set the Storage Bus to &eExtract Only&r so AE doesn't try to store random fluids and items in the Chemical Reactor, and you may want to &ereduce the priority&r of the Storage Bus as well: this will signal to AE that you want it to remove fluids from that location first. Also, if multiple fluids are produced, &ethe machine will not resume processing if it doesn't have room for all fluid outputs&r."
+				""
+				"When you get access to them, it's probably just better to use single-fluid-formatted &aFluid Storage Cells&r and dump outputs into AE via Interfaces. You can fill up the cells, then pull the fluids out wherever else you need them. An alternative to this is storage buses on &3Gregtech Tanks and Drums&r."
+			]
+			icon: "gtceu:lv_electric_pump"
+			id: "629EE31D008CE024"
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				id: "07C3F4B4C95C2CE4"
+				type: "checkmark"
+			}]
+			title: "Fluid Logistics"
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6AE36CD4F39DAB08"]
+			description: ["The place for your very first chemical reactions, namely making some improved substrates."]
+			id: "3EB45B47E4984F8F"
+			rewards: [{
+				id: "502EE66505B796F5"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "50215C68E5DD8610"
+				item: "gtceu:lv_chemical_reactor"
+				type: "item"
+			}]
+			title: "LV Chemical Reactor"
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6306919AEC5BBECF"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&9Ethylene&r is a hydrocarbon obtained from &9Oil Processing&r, or by dehydrating &9Ethanol&r with &9Sulfuric Acid&r in a &3Chemical Reactor&r. Choose a method that works for you:"
+				""
+				"- The &9Ethanol&r route allows you to use your existing &6Sugarcane&r farm to produce &9Ethylene&r. However, the recipes require &bMedium Voltage&r machines to run."
+				""
+				"- The &9Oil Processing&r route requires &2only LV machines&r, but you will have to source &9Oil&r, or its variants, from somewhere. &2Severely Steam-Cracked Light Fuel&r is most efficient with &9Oil and Heavy Oil&r. &2Severely Steam-Cracked Naphtha&r is more efficient when you are using &9Raw Oil and Light Oil&r."
+				""
+				"It is an extremely important chemical in the production of plastics, as you'll need &9Ethylene&r in your production of &9Polyethylene (PE)&r, &9Polyvinyl Chloride (PVC)&r, and can be used in the production of &9Styrene-Butadiene Rubber (SBR)&r, the best form of rubber."
+			]
+			hide_until_deps_visible: true
+			icon: "gtceu:ethylene_bucket"
+			id: "23CB7196459A0BB5"
+			rewards: [{
+				id: "4A5143102D8D0D94"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "2CF36337510C3EDB"
+					item: "gtceu:ethylene_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2FFA0CD9F2C20753"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2Ethylene"
+			x: 17.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["604CCBE824D03A74"]
+			description: [
+				"&6Steam Turbine Generators&r are the easiest way to start generating &eEU&r with &bGregTech&r."
+				""
+				"&9Steam&r can be input on any side other than the side with the red square around a wire, which is reserved for &eEU&r output."
+			]
+			id: "01F20269FEB12684"
+			progression_mode: "flexible"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				count: 4L
+				id: "46992FB2037BCE9C"
+				item: "gtceu:lv_steam_turbine"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 4.0d
 		}
 	]
 	title: "LV"

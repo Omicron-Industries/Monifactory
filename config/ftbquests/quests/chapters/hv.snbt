@@ -7,7 +7,260 @@
 	icon: "kubejs:hv_universal_circuit"
 	id: "39B513DAFF8249A7"
 	order_index: 4
-	quest_links: [ ]
-	quests: [ ]
+	quest_links: [{
+		id: "67C0B2ECBFE8CBCA"
+		linked_quest: "15A43AB700CADF2D"
+		x: -4.5d
+		y: 1.25d
+	}]
+	quests: [
+		{
+			description: [
+				"&9Vinyl Chloride&r is an industrial chemical made from chlorinating &9Ethylene&r (adding &9Chlorine&r at high temperature) in a &3Chemical Reactor&r. &9Ethane&r can be used as an alternative reagent."
+				""
+				"It is used to create the plastic &9Polyvinyl Chloride&r, most well known as PVC. While it deviates from reality, in GregTech you chemically react Vinyl Chloride and &9Oxygen&r to polymerize it into PVC. "
+				""
+				"Later, you can use &9Titanium Tetrachloride&r to catalyze this reaction as well for greater yield."
+				""
+				"You'll only need to solidify this into sheet form. If you want PVC pipes too, you can pulverise the sheet into dust and use that in the extruder, or you can solidify it into bars separately."
+				""
+				"&6PVC Sheets&r are superior to &6Polyethylene Sheets&r for making plastic substrates, producing twice as many &6Plastic Boards&r per craft."
+			]
+			id: "004DEF5DBCFC79A7"
+			rewards: [{
+				id: "73898D98CC6F46B7"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "79E2405FDD48E0D1"
+				item: "gtceu:polyvinyl_chloride_plate"
+				type: "item"
+			}]
+			title: "Polyvinyl Chloride"
+			x: -0.9375d
+			y: -2.1875d
+		}
+		{
+			dependencies: ["5B0200011DF8E1B6"]
+			description: [
+				"You'll need &9Chlorine&r at this point. It is an important ingredient in many chemical processes, and you can currently get it from electrolyzing either &6Salt&r or &6Rock Salt&r."
+				""
+				"&2Later, you can use Fluid Rigs or break down Ghast Tears to obtain Salt Water, and electrolyze it to Chlorine. "
+				""
+				"&rUsing Fluid Rigs is the best way to obtain mass amounts of Chlorine."
+			]
+			icon: "gtceu:chlorine_bucket"
+			id: "5EF05E3A525A6044"
+			rewards: [{
+				id: "31BD6E09C263D7F2"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "3BD7CC668244473A"
+					item: "gtceu:chlorine_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3D0ACD0B346CB61F"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2Chlorine"
+			x: 0.3125d
+			y: -2.1875d
+		}
+		{
+			description: [
+				"&2Sodium Potassium is a mix of… take a guess."
+				""
+				"&2It's used in the construction of HV and above Energy and Dynamo hatches."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:sodium_potassium_bucket"
+			id: "3CD55677F4EDFD46"
+			rewards: [{
+				id: "1A4CE59A69EA626A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "730BFC265AAD661C"
+					item: "gtceu:sodium_potassium_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "313702230FF6EC72"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2Sodium Potassium"
+			x: 0.3125d
+			y: -0.4375d
+		}
+		{
+			description: ["&6Inductors&r, known as &2Small Coils&r in other versions of GregTech, are another circuit component you will need. For the best results, use &6Nickel Zinc Ferrite&r and &6Annealed Copper&r to make these. But depending on which setups you build first, you may not need to make many of the basic version over the SMD version."]
+			id: "54FFF6296566F7EB"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "59A86E6ABDA3A306"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:inductors"
+					}
+				}
+				title: "Any #gtceu:capacitors"
+				type: "item"
+			}]
+			title: "Inductors"
+			x: -5.6875d
+			y: -1.9375d
+		}
+		{
+			description: [
+				"&6Sulfur&r will be used in a variety of upcoming chemical reactions."
+				""
+				"It can be electrolyzed easily from &6Sphalerite&r (which also provides &6Gallium&r), &6Cinnabar&r, and &6Pyrite&r. Alternately, Sulfur can be acquired through &bHNN&r in Normal Mode."
+			]
+			id: "4F1C56E2A84B4A0A"
+			rewards: [{
+				id: "0E5D09CAE5A1DE9D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "41903D00BB1BA002"
+				item: "gtceu:sulfur_dust"
+				type: "item"
+			}]
+			title: "Sulfur"
+			x: -3.9375d
+			y: 3.625d
+		}
+		{
+			description: [
+				"&2Sodium Persulfate and Iron III Chloride&r are used to make cheaper &9Good Circuit Boards&r, as it cuts the Silver amount by a factor of four. They are also &9required&r to make &9Plastic Circuit Boards&r, and circuit boards afterwards."
+				""
+				"Making &aSodium Persulfate&r with &6Salt&r will yield &aHydrochloric Acid&r as a coproduct, which you may re-use to make &aIron III Chloride&r."
+				"Alternatively, the &aHydrogen&r byproduct when making &aIron III Chloride&r can be recycled back into &aHydrochloric Acid&r in a closed loop, requiring only &aChlorine&r and &aIron&r as inputs."
+				"The decision is entirely yours as there is no single best approach as of now. With more automation later in the game, Iron III Chloride will be the cheaper and more straightforward path."
+				""
+				"Sodium Persulfate&r can also be used in &9Ore Processing&r in the &3Chemical Bath&r to get various bonus outputs you would not normally obtain. It is completely optional, but pretty rewarding."
+			]
+			icon: "gtceu:sodium_persulfate_bucket"
+			id: "27AEA5DCC3317F4A"
+			rewards: [{
+				id: "7C2404B3D3685DB1"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			subtitle: "Iron The Third"
+			tasks: [
+				{
+					id: "701E403F2570D01F"
+					item: "gtceu:sodium_persulfate_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "77226DE0460537A2"
+					item: "gtceu:iron_iii_chloride_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "71BC19E73BFD300B"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2Sodium Persulfate and Iron III Chloride"
+			x: -2.6875d
+			y: -0.875d
+		}
+		{
+			dependencies: ["74935A3553451178"]
+			description: [
+				"&6Empty Spray Cans&r can be filled with the liquid form of any color dye in a &3Canner&r. Once filled, they can dye any dye-able block (such as &6wool&r or &bAE2 &6cables&r) by simply right clicking. Cans alternatively can also be filled with solvent, causing them to un-dye clicked blocks."
+				""
+				"Hold shift when dyeing blocks to dye multiple connected blocks at once!"
+				""
+				"In addition to dye-able blocks, &bGregTech&r &6wires&r, &6cables&r, &6machines&r, &6hatches&r and &6buses&r can be dyed."
+				""
+				"Importantly, &edyed &bGT&e hatches/buses behave differently than when undyed&r. When dyed, they will share their contents with all other hatches/buses on the multi that are dyed the same color or undyed. Hatches/buses of different colors will not share contents. This can be quite helpful when you need to have separate 'groups' of hatches/buses on a multiblock, such as when dealing with different program circuits."
+			]
+			hide_dependency_lines: true
+			id: "67E9A24BD9A00CAA"
+			size: 1.75d
+			subtitle: "More than just colors!"
+			tasks: [{
+				id: "67B336230E2E8138"
+				item: "gtceu:empty_spray_can"
+				type: "item"
+			}]
+			title: "Spray Painting"
+			x: -6.5625d
+			y: 0.875d
+		}
+		{
+			description: [
+				"Another alloy."
+				""
+				"&2In EV Age, you can build an Alloy Blast Smelter which performs the recipe faster."
+			]
+			id: "4F4C4E594A7E9FB3"
+			rewards: [{
+				id: "1F6B10D814BA5D7F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "476F4594DD7C4AF6"
+				item: "gtceu:vibrant_alloy_ingot"
+				type: "item"
+			}]
+			x: -1.75d
+			y: 4.0d
+		}
+		{
+			description: ["A pair of &6Double-Layer RF Capacitors&r combined with some &6Vibrant Alloy&r and &6Glowstone&r creates an &6Octadic RF Capacitor&r, which is a tier three &bEnder IO&r capacitor."]
+			id: "61FF51BC0F630237"
+			rewards: [{
+				id: "24343829A9D10546"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "4F71D337D803A120"
+				item: "enderio:octadic_capacitor"
+				type: "item"
+			}]
+			x: -1.75d
+			y: 1.5d
+		}
+	]
 	title: "HV"
 }

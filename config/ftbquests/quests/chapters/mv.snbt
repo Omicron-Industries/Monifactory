@@ -15,8 +15,8 @@
 			image: "monifactory:textures/quests/github_invertocat_white.png"
 			rotation: 0.0d
 			width: 1.0d
-			x: -1.75d
-			y: -10.5d
+			x: -2.5d
+			y: -9.75d
 		}
 		{
 			click: "https://discord.gg/4jch9Rs2Cq"
@@ -26,94 +26,19 @@
 			image: "monifactory:textures/quests/discord-symbol-white.png"
 			rotation: 0.0d
 			width: 1.32d
-			x: 2.0d
-			y: -10.5d
+			x: 2.5d
+			y: -9.75d
 		}
 	]
 	order_index: 3
-	quest_links: [
-		{
-			id: "54DA67D96DDF6F24"
-			linked_quest: "73F8EA8E7DCC94E9"
-			shape: "hexagon"
-			size: 2.0d
-			x: -27.25d
-			y: 10.0d
-		}
-		{
-			id: "746EFB585006CF0F"
-			linked_quest: "0D6C8FFD01BE5C21"
-			shape: "hexagon"
-			x: -1.75d
-			y: 1.5d
-		}
-		{
-			id: "6DB017E9911300A9"
-			linked_quest: "2F04FA8D3E15E375"
-			shape: "hexagon"
-			x: -7.25d
-			y: 0.0d
-		}
-		{
-			id: "4065DEBE89F8D723"
-			linked_quest: "3650EF39B5AB4A7D"
-			shape: "hexagon"
-			x: -3.25d
-			y: 3.25d
-		}
-		{
-			id: "3127A65D63213C8E"
-			linked_quest: "3B639F4061B00F1A"
-			shape: "gear"
-			size: 1.5d
-			x: -5.0d
-			y: 1.5d
-		}
-		{
-			id: "1CC86021C7B35D80"
-			linked_quest: "7B1D349ADD9D1140"
-			x: -0.5d
-			y: 16.0d
-		}
-		{
-			id: "7E3F8641F38F97A4"
-			linked_quest: "15A43AB700CADF2D"
-			x: -0.5d
-			y: 17.5d
-		}
-		{
-			id: "7FC84014DAAD0025"
-			linked_quest: "6D434F3B0E720A5A"
-			shape: "hexagon"
-			size: 1.25d
-			x: -7.75d
-			y: 11.75d
-		}
-		{
-			id: "7561E446EE4A0E0F"
-			linked_quest: "6197C51E04761371"
-			shape: "hexagon"
-			size: 2.0d
-			x: -5.0d
-			y: -3.5d
-		}
-		{
-			id: "18FF02BF416C114B"
-			linked_quest: "715BC5C7DAC53B7B"
-			shape: "hexagon"
-			size: 2.0d
-			x: -26.0d
-			y: 2.0d
-		}
-		{
-			id: "178D2578F79BA2F8"
-			linked_quest: "491180694DA10086"
-			shape: "hexagon"
-			size: 2.0d
-			x: -27.75d
-			y: 4.75d
-		}
-	]
+	quest_links: [{
+		id: "3E9C95D2B00EC0F3"
+		linked_quest: "6F32A8739D8E792A"
+		shape: "hexagon"
+		size: 3.0d
+		x: -12.5d
+		y: 11.5d
+	}]
 	quests: [
 		{
 			dependencies: [
@@ -136,11 +61,11 @@
 				type: "item"
 			}]
 			title: "&2MV Machine Hulls"
-			x: -20.75d
-			y: -6.5d
+			x: 0.0d
+			y: -7.5d
 		}
 		{
-			dependencies: ["5C4E189A3E401566"]
+			dependencies: ["34088AA67B081814"]
 			description: [
 				"An &3MV Electrolyzer&r allows you to process recipes that require up to &bMV&r power, and can optionally overclock recipes requiring up to &8LV&r power."
 				""
@@ -154,14 +79,14 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.75d
 			tasks: [{
 				id: "4EAF3DDFCD0B6CC9"
 				item: "gtceu:mv_electrolyzer"
 				type: "item"
 			}]
-			x: -22.25d
-			y: 5.0d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["64ABEB1EF9F81EA4"]
@@ -180,7 +105,7 @@
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
 					id: "78893122841FDA9D"
@@ -210,8 +135,8 @@
 				}
 			]
 			title: "&9Steam Separator"
-			x: -32.625d
-			y: -5.5d
+			x: -22.0d
+			y: -5.1875d
 		}
 		{
 			description: [
@@ -233,7 +158,7 @@
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
-			size: 1.5d
+			size: 2.0d
 			tasks: [{
 				id: "664AA874D1C259BC"
 				item: {
@@ -284,34 +209,8 @@
 				type: "item"
 			}]
 			title: "&2Super and Quantum Tanks"
-			x: -34.25d
-			y: -5.5d
-		}
-		{
-			description: [
-				"&n&9Monifactory&r&r shares an official Discord server with the other projects under Omicron Industries, which serves as a useful community resource."
-				""
-				"On the server, there are flowcharts and guides to help you with many parts of the pack accessible via the server's helpful bot, development announcements and more are available in the &n#announcements&r channel, and the community helps with tech support questions, and investigates possible bug reports."
-				""
-				"You can also chat with many fellow players there if you like, who are largely willing to help with general questions one might have."
-				"{@pagebreak}"
-				"[\"\",{\"text\":\"To join the server, you can use the button on the Main Menu to go to the join URL, or if you're not into Discord you can find other projects from Omicron Industries, on \"},{\"color\":\"blue\",\"underlined\":true,\"text\":\"this\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://github.com/Omicron-Industries\"}},{\"text\":\" GitHub page.\"}]"
-				""
-				"[\"\",{\"text\":\"Issue tracking and development is handled on the respective GitHub project repositories. The repository for this pack is \"},{\"color\":\"blue\",\"underlined\":true,\"text\":\"here\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://github.com/Omicron-Industries/Monifactory\"}},{\"text\":\".\"}]"
-			]
-			disable_toast: true
-			icon: "minecraft:writable_book"
-			id: "09606628B678BB62"
-			optional: true
-			size: 1.5d
-			subtitle: "what's a voltage? can I eat it?"
-			tasks: [{
-				id: "5F586EB63FC79812"
-				type: "checkmark"
-			}]
-			title: "Discord and GitHub"
-			x: 0.0d
-			y: -10.5d
+			x: -23.625d
+			y: -5.1875d
 		}
 		{
 			dependencies: ["1DBBE96165C7987D"]
@@ -329,6 +228,7 @@
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
+			shape: "diamond"
 			size: 1.5d
 			tasks: [
 				{
@@ -345,10 +245,11 @@
 				}
 			]
 			title: "Soldering Alloy"
-			x: -27.125d
-			y: 8.3125d
+			x: 0.0d
+			y: 9.5d
 		}
 		{
+			dependencies: ["4BD6E41EEE6160D9"]
 			description: [
 				"Your first &6HV&r circuit, formed from two &6Good Integrated Circuits&r, &6RAM&r, and &6Transistors&r, among other ingredients."
 				""
@@ -362,18 +263,19 @@
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.0d
+			shape: "gear"
+			size: 2.5d
 			tasks: [{
 				id: "5E08722B6D874144"
 				item: "gtceu:advanced_integrated_circuit"
 				type: "item"
 			}]
 			title: "The First Tier Three Circuits"
-			x: -17.75d
-			y: 13.0d
+			x: -6.5d
+			y: 11.5d
 		}
 		{
+			dependencies: ["067D786CA35A5E01"]
 			description: ["Two &6Basic Integrated Circuits&r and various other components will create a &6Good Integrated Circuit&r."]
 			id: "4BD6E41EEE6160D9"
 			rewards: [{
@@ -382,17 +284,23 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.0d
+			size: 1.75d
 			tasks: [{
 				id: "5A11FC7C6F900EDB"
 				item: "gtceu:good_integrated_circuit"
 				type: "item"
 			}]
 			title: "The Second Tier Two Circuits"
-			x: -16.5d
-			y: 13.0d
+			x: -3.0d
+			y: 11.5d
 		}
 		{
+			dependencies: [
+				"56924FC6B029BA0F"
+				"3F194D79C3C4392C"
+				"4A94431A297D3D5A"
+				"267B045593379C52"
+			]
 			description: [
 				"While &7LV&r &6Integrated Circuits&r might not seem easier to mass produce than &6Electronic Circuits&r, they're required to produce the &6Advanced Integrated Circuit&r, your first &6HV&r circuit."
 				""
@@ -405,17 +313,18 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.0d
+			size: 1.75d
 			tasks: [{
 				id: "0453F9CD10CC750E"
 				item: "gtceu:basic_integrated_circuit"
 				type: "item"
 			}]
 			title: "The Second Tier One Circuits"
-			x: -15.25d
-			y: 13.0d
+			x: 0.0d
+			y: 11.5d
 		}
 		{
+			dependencies: ["2956488A9683EE63"]
 			description: [
 				"&3Circuit Assemblers&r are the linchpin of your factory, gating progression through the &6Circuits&r. "
 				""
@@ -432,7 +341,7 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.0d
+			size: 1.75d
 			subtitle: "Pick-n-Place"
 			tasks: [{
 				id: "0276921B0132A752"
@@ -440,13 +349,17 @@
 				type: "item"
 			}]
 			title: "&7LV&r Circuit Assembler"
-			x: -14.25d
-			y: 13.0d
+			x: 0.0d
+			y: 14.0d
 		}
 		{
-			dependencies: ["74935A3553451178"]
+			dependencies: [
+				"5C4E189A3E401566"
+				"135C196203A78417"
+			]
 			dependency_requirement: "one_completed"
 			description: ["&aMV Batteries&r function essentially the same as &aLV Batteries&r, only stronger. They also need to be put into &3MV Machines, MV Battery Buffers&r or &3MV Turbo Chargers&r."]
+			hide_until_deps_visible: true
 			icon: {
 				Count: 1
 				id: "gtceu:mv_lithium_battery"
@@ -454,20 +367,22 @@
 					Charge: 420000L
 				}
 			}
-			id: "745E73E9B9722972"
+			id: "37D6FC8648ADD233"
 			rewards: [{
-				id: "055BAAAD545A7526"
+				id: "7B314CEF34C97C18"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
+			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "53CDEA33836388FC"
+				id: "4B3F7047793D36FD"
 				item: "gtceu:mv_battery_hull"
 				type: "item"
 			}]
 			title: "MV Power Storage"
-			x: -14.75d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["61CC4AD6FAE15248"]
@@ -479,14 +394,15 @@
 				"Centrifuges also have other uses like unmixing compound dusts and fluids, or getting &6Rubber Pulp&r, which can be chemically reacted with &6Sulfur&r to efficiently make &9liquid Rubber&r."
 			]
 			icon: "gtceu:lv_centrifuge"
-			id: "545CE703888598AA"
+			id: "37A3EB604DA4484C"
 			rewards: [{
-				id: "4E4081EE64FF24D0"
+				id: "29EAC8EA1D0F8C16"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
+			size: 2.0d
 			tasks: [{
-				id: "1A1771D4FC65E77A"
+				id: "1C32DA0436C738B1"
 				item: {
 					Count: 1
 					id: "itemfilters:or"
@@ -511,8 +427,8 @@
 				type: "item"
 			}]
 			title: "Centrifuge"
-			x: -14.75d
-			y: -3.25d
+			x: -25.375d
+			y: -7.6875d
 		}
 		{
 			dependencies: ["5F109188BE4D9767"]
@@ -522,15 +438,16 @@
 				"For the &6Antimony&r you'll need, smelt &6Stibnite Ore&r or process &6Tetrahedrite Ore&r and &6Realgar Ore&r."
 			]
 			icon: "gtceu:lv_canner"
-			id: "79DF1C8234A68998"
+			id: "01AB635DDD186891"
 			rewards: [{
-				id: "7C8B4980283C7359"
+				id: "7D06540417ECD509"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
+			size: 2.0d
 			tasks: [
 				{
-					id: "0008F9A018831790"
+					id: "21C362805A9791E6"
 					item: {
 						Count: 1
 						id: "itemfilters:or"
@@ -555,103 +472,51 @@
 					type: "item"
 				}
 				{
-					id: "7E3D0598A61EB59B"
+					id: "27BB44CDC15055AA"
 					item: "gtceu:antimony_dust"
 					type: "item"
 				}
 				{
-					id: "72DAAC37B21A7D7A"
+					id: "0207ADC7399CC158"
 					item: "gtceu:battery_alloy_ingot"
 					type: "item"
 				}
 			]
 			title: "Canner"
-			x: -14.75d
-			y: -1.5d
+			x: -25.375d
+			y: -5.9375d
 		}
 		{
-			description: [
-				"&2The Sifter gets you Flawless and Exquisite Gems from Crushed Purified Gem Ores. Overall it results in a higher yield."
-				""
-				"&2You will need small quantities of Flawless Emeralds for MV Emitter and Sensor components."
+			dependencies: [
+				"342AC46F661DC6FA"
+				"520832C0560CE2FC"
 			]
-			icon: "gtceu:lv_sifter"
-			id: "370EC3B73527E600"
-			rewards: [{
-				id: "0E3FE8507329EF52"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "22F18FBE5B926A85"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "gtceu:lv_sifter"
-							}
-							{
-								Count: 1b
-								id: "gtceu:mv_sifter"
-							}
-							{
-								Count: 1b
-								id: "gtceu:hv_sifter"
-							}
-						]
-					}
-				}
-				title: "LV, MV, or HV Sifter"
-				type: "item"
-			}]
-			title: "&2Sifter"
-			x: -17.0d
-			y: 1.5d
-		}
-		{
 			description: [
 				"The &3Atomic Reconstructor&r is capable of reconstructing standard materials into special variants."
 				""
 				"Most important recipes are at &bMV&r, so you'll need one at that tier or higher."
 			]
 			icon: "gtceu:mv_atomic_reconstructor"
-			id: "602A80BC7444E64D"
+			id: "18E6BEF53C031F96"
 			rewards: [{
-				id: "4130F490E4C9DBAB"
+				id: "079C13BF754BF64B"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "5173687E0DB3AB61"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "gtceu:mv_atomic_reconstructor"
-							}
-							{
-								Count: 1b
-								id: "gtceu:hv_atomic_reconstructor"
-							}
-						]
-					}
-				}
-				title: "MV or HV Atomic Reconstructor"
+				id: "282BC99360E57B0C"
+				item: "gtceu:mv_atomic_reconstructor"
+				title: "Atomic Reconstructor"
 				type: "item"
 			}]
 			title: "Atomic Reconstructor"
-			x: -6.5d
-			y: -3.5d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
+			dependencies: ["18E6BEF53C031F96"]
 			description: [
 				"Vanilla enchanting mechanics are just so tedious. Don't you wish you could just make a specific enchant instead of grinding levels and rolling the dice?"
 				""
@@ -661,67 +526,87 @@
 				""
 				"You can also make the &9Mending&r enchant which allows you to infinitely repair the item when damaged using &9Liquid XP&r in an &bEnder IO &aFluid Tank&r or &aPressurized Fluid Tank&r."
 			]
-			id: "37D0025D9718E956"
+			id: "4D8191937DFD2739"
 			rewards: [{
-				id: "7F2C2EA3A35E4F16"
+				id: "3D372493B4EE75F8"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
-				id: "3F758CC835A35F00"
+				id: "3AD26B5DF0A20D34"
 				item: "enderio:enchanter"
 				type: "item"
 			}]
-			x: -8.5d
-			y: -3.5d
+			x: 0.0d
+			y: 0.5d
 		}
 		{
-			dependencies: ["53347AAAE4495F95"]
+			dependency_requirement: "all_started"
 			description: [
 				"A hefty amount of &6Silicon Dust&r and a pinch of &2Gallium Arsenide &rcooked in an &3EBF&r will net you a &6Silicon Boule&r, the starting point for &6Circuit Wafers&r."
 				""
 				"Make sure your power system is up to the task. These take &27.5 minutes and 1,080,000 EU&r to process."
 			]
-			id: "7009ADFB31E9E64D"
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "1C11A66AC0B5F300"
+			min_required_dependencies: 2
 			rewards: [{
-				id: "3857A93D1280E9B6"
+				id: "5E6ED74648C9876B"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "417A9790F5778F45"
+				id: "09476C8CC18C30D7"
 				item: "gtceu:silicon_boule"
 				type: "item"
 			}]
 			title: "&2Silicon Boules"
-			x: -12.5d
-			y: -1.5d
+			x: -18.8125d
+			y: -9.1875d
 		}
 		{
+			dependencies: ["563838776F96E7F7"]
 			description: [
+				"A hefty amount of &6Silicon Dust&r and a pinch of &2Gallium Arsenide &rcooked in an &3EBF&r will net you a &6Silicon Boule&r, the starting point for &6Circuit Wafers&r."
+				""
+				"Make sure your power system is up to the task. These take &27.5 minutes and 1,080,000 EU&r to process."
+				""
 				"&6Wafers&r are thin pieces of silicon cut from a &6Silicon Boule&r."
 				"Their primary purpose is engraving &6Circuit Wafers&r."
 				""
 				"You'll be needing huge amounts of these Wafers for circuits. Silicon Boules currently take a very long time to craft, so consider parallelizing the recipe in multiple &3EBF&rs and making a stockpile of them."
 			]
-			id: "56082C2C249956D5"
+			id: "3D460F18BC873DF9"
 			rewards: [{
-				id: "4CBEAEC419441EFD"
+				id: "7D432C427931586E"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
-			tasks: [{
-				id: "5090616458DB6372"
-				item: "gtceu:silicon_wafer"
-				type: "item"
-			}]
+			size: 1.75d
+			tasks: [
+				{
+					id: "53F03B1D9B794865"
+					item: "gtceu:silicon_boule"
+					type: "item"
+				}
+				{
+					id: "34ED568C3B1C84CF"
+					item: "gtceu:silicon_wafer"
+					type: "item"
+				}
+			]
 			title: "Silicon Wafers"
-			x: -12.5d
-			y: 0.0d
+			x: 0.0d
+			y: 6.5d
 		}
 		{
+			dependencies: ["404D7B1B3E51026A"]
 			description: [
 				"Cuts things up."
 				""
@@ -734,23 +619,29 @@
 				"Cutting Machines work with plain &9Water&r for all recipes. You can also use &9Distilled Water&r which speeds up the processing somewhat, or &9Lubricant&r that speeds it up greatly (and uses very little per operation)."
 				"&2It might be worth handcrafting a drum worth of Lubricant to save a significant amount of processing time. Later on, you will be able to fully automate production and supply of Lubricant.&r"
 			]
-			id: "12807AA97143C7B2"
+			id: "563838776F96E7F7"
 			rewards: [{
-				id: "365AFA594A08ADE7"
+				id: "7D78F2164A7E6B05"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "3D4B6CA195BE2B9A"
+				id: "247D50D9CB00A866"
 				item: "gtceu:mv_cutter"
 				type: "item"
 			}]
 			title: "&2MV Cutter"
-			x: -10.5d
-			y: 0.0d
+			x: 2.0d
+			y: 6.5d
 		}
 		{
+			dependencies: [
+				"3D460F18BC873DF9"
+				"136054D3E5C9D501"
+				"5C54A46189BCE06C"
+			]
 			description: [
 				"&6Circuit Wafers&r are batches of integrated circuits engraved onto a wafer of electronics-grade silicon."
 				""
@@ -759,124 +650,176 @@
 				"These are important components and will be used for making more advanced Circuits."
 			]
 			icon: "gtceu:ilc_wafer"
-			id: "698D4A429934A669"
+			id: "3F194D79C3C4392C"
 			rewards: [{
 				count: 2
-				id: "62FF805A3AF2AA46"
+				id: "12EB52D74D409255"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [
 				{
-					id: "4ECCE2C189367CF2"
+					id: "4543889059FDE96B"
 					item: "gtceu:ilc_wafer"
 					type: "item"
 				}
 				{
-					id: "241D8A2ADD94A2AA"
+					id: "3360220CB2F5DAC0"
 					item: "gtceu:ilc_chip"
+					type: "item"
+				}
+				{
+					id: "631EFE3FD05E8D86"
+					item: "gtceu:ulpic_wafer"
+					type: "item"
+				}
+				{
+					id: "7B082EF7167DDF12"
+					item: "gtceu:ulpic_chip"
+					type: "item"
+				}
+				{
+					id: "5FFD6A245A16D227"
+					item: "gtceu:ram_wafer"
+					type: "item"
+				}
+				{
+					id: "7FE0256783A889FB"
+					item: "gtceu:ram_chip"
 					type: "item"
 				}
 			]
 			title: "Circuit Wafers"
-			x: -12.5d
-			y: 1.5d
+			x: -4.5d
+			y: 8.0d
 		}
 		{
+			dependencies: [
+				"342AC46F661DC6FA"
+				"34088AA67B081814"
+			]
 			description: [
 				"A &3Laser Engraver&r is used to engrave circuits onto &6Wafers&r."
 				""
 				"The type of circuit will depend on the kind of wafer used and which &aLens&r is in the machine."
 			]
-			id: "1E77BCFC27CB7AE4"
+			id: "5C54A46189BCE06C"
 			rewards: [{
-				id: "66CA33A8D960F293"
+				id: "154D99EC691E022D"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "43B7F5531E2FB533"
+				id: "1209DF6A057A1827"
 				item: "gtceu:mv_laser_engraver"
 				type: "item"
 			}]
 			title: "MV Laser Engraver"
-			x: -14.0d
-			y: 1.5d
+			x: -4.5d
+			y: 2.5d
 		}
 		{
+			dependencies: [
+				"65EFE1DB7ABC3C88"
+				"3054D3CE8F49AB20"
+				"3AB0402B19DD5BA8"
+				"5C4E189A3E401566"
+			]
 			description: [
 				"&2An expensive advanced component used in the construction of the MV Precision Laser Engraver and MV Circuit Assembler."
 				""
 				"Process some Emerald Ore in the Sifter to get the Flawless Emerald required to craft this."
 			]
-			id: "24372E4E24DC459A"
+			hide_dependency_lines: true
+			id: "342AC46F661DC6FA"
 			rewards: [{
-				id: "28F7F01DD280E29D"
+				id: "24064766ADEF93A2"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "191AAB252A3491F1"
+				id: "30CB4397E52401C9"
 				item: "gtceu:mv_emitter"
 				type: "item"
 			}]
 			title: "&2MV Emitter"
-			x: -15.5d
-			y: 1.5d
+			x: -2.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["2A84013C14085C7B"]
+			dependencies: [
+				"2A84013C14085C7B"
+				"4EC2E58F3ED24B9F"
+			]
 			description: [
 				"You'll need a variety of &alenses&r for use in &3Precision Laser Engravers&r, all of which are made in the &2Lathe&r."
 				""
 				"Initially you'll need a &a&3&2Ruby Lens&r. Soon you will need &2Diamond, Emerald, and Sapphire Lenses. &2You can choose to use an MV Lathe to get a lens from a plate, or sift for an Exquisite Gem and use an LV Lathe."
 			]
-			icon: "gtceu:ruby_lens"
-			id: "3E398800A7C42937"
+			id: "136054D3E5C9D501"
 			rewards: [{
-				id: "13BC959CAA303AFE"
+				id: "3AF47038070DE551"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
-			tasks: [{
-				id: "35843DFE2B90F3AF"
-				item: "gtceu:ruby_lens"
-				type: "item"
-			}]
+			size: 1.75d
+			tasks: [
+				{
+					id: "2C3B9A483C522917"
+					item: "gtceu:ruby_lens"
+					type: "item"
+				}
+				{
+					id: "37FEC75B48D3C9E2"
+					item: "gtceu:sapphire_lens"
+					type: "item"
+				}
+				{
+					id: "4A21AB44C975287A"
+					item: "gtceu:emerald_lens"
+					type: "item"
+				}
+			]
 			title: "&2Lenses"
-			x: -11.25d
-			y: 1.5d
+			x: -7.0d
+			y: 8.0d
 		}
 		{
+			dependencies: ["18993A03580C518F"]
 			description: [
 				"&2A bit of Vanadium Steel is used for progression. It's also a very strong tool material."
 				""
 				"&6Vanadium&r is obtained from &6Vanadium Magnetite Ore&r."
 			]
-			id: "281854E2634F840D"
+			id: "404D7B1B3E51026A"
 			rewards: [{
-				id: "6551A68840CE9BF2"
+				id: "618C88F0E94B051B"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "15B741770228FEFF"
+				id: "02BA35FEDFF0BBD0"
 				item: "gtceu:vanadium_steel_ingot"
 				type: "item"
 			}]
 			title: "&2Vanadium Steel"
-			x: -8.5d
-			y: 0.0d
+			x: 3.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"517A89E954C7EA74"
 				"5C6580D489CD2376"
+				"62675EC06B0B761E"
 			]
 			dependency_requirement: "one_completed"
 			description: [
@@ -884,138 +827,55 @@
 				""
 				"There are several ways to get this stuff:\n1. Electrolyze &6Ruby Dust&r.\n2. Process &6Ruby Ore&r for a small chance to get Chromium.\n3. Mix and centrifuge &9Gem Slurries&r. These can also provide &6Manganese&r.\n4. Mine &6Chromite&r in The End.\nYou will need a lot of this soon, so be sure to accumulate a lot of it."
 			]
-			id: "7706E9F5B199D8E8"
+			id: "18993A03580C518F"
+			min_required_dependencies: 2
 			rewards: [{
-				id: "56CD03B593CB1D6C"
+				id: "4B5E081270BD51EA"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.75d
 			tasks: [{
-				id: "42F2B15351438B3D"
+				id: "3D6B9F869945D38A"
 				item: "gtceu:chromium_dust"
 				type: "item"
 			}]
 			title: "Chromium"
-			x: -8.5d
-			y: 3.25d
+			x: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
 				"3B639F4061B00F1A"
-				"5C4E189A3E401566"
-			]
-			description: [
-				"An &3MV Electrolyzer&r allows you to process recipes that require up to &bMV&r power, and can optionally overclock recipes requiring up to &8LV&r power."
-				""
-				"This means you can split more kinds of things for useful products."
-			]
-			icon: "gtceu:mv_electrolyzer"
-			id: "2CC16837264A37F0"
-			rewards: [{
-				id: "2BB63F6AE19AB570"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			size: 1.0d
-			tasks: [{
-				id: "658EC5D3EAB012DE"
-				item: "gtceu:mv_electrolyzer"
-				type: "item"
-			}]
-			title: "&bMV Electrolyzer&r"
-			x: -6.0d
-			y: 3.25d
-		}
-		{
-			dependencies: [
-				"5C4E189A3E401566"
-				"3B639F4061B00F1A"
+				"34088AA67B081814"
 			]
 			description: [
 				"&2In GTm, higher-tier blends of dusts require higher-tier Mixers to mix. The MV Mixer is required for making Vanadium Steel and Stainless Steel."
 				""
 				"There will not be more mixer quests after this one. Remember this when making higher-tier dust blends."
 			]
-			id: "5C6580D489CD2376"
+			id: "62675EC06B0B761E"
 			rewards: [{
-				id: "472E14F5CE23FB4C"
+				id: "2C7493D21BBA68AF"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "13DEDABB167DB950"
+				id: "20D174F954B754E5"
 				item: "gtceu:mv_mixer"
 				type: "item"
 			}]
 			title: "&2MV Mixer"
-			x: -6.5d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"53347AAAE4495F95"
-				"6197C51E04761371"
-			]
-			description: [
-				"&6Diodes&r are a component in the next Circuit tiers. They are made in an &3Assembler&r from liquid &9Glass&r, &6Fine Copper Wire&r and &6Gallium Arsenide&r. "
-				""
-				"Always be on the lookout for &ebetter recipes&r! &6Fine Annealed Copper Wire&r doubles your yield, and &9Polyethylene&r unlocks a few more efficient recipes."
-			]
-			id: "55DDD463559C9EBA"
-			rewards: [{
-				id: "46B02268CD295975"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "4D81FBD78893818D"
-				item: "gtceu:diode"
-				type: "item"
-			}]
-			title: "Diodes"
-			x: -5.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["6197C51E04761371"]
-			description: [
-				"The &6Machine Controller&r is a cover that manages the operation of &bGregTech&r machines, similar to a &aSoft Mallet&r. These are crucial for &epassive automation&r, where a machine is dedicated to keeping something in stock for you."
-				""
-				"\"Machines\" here is broader than you might think. It of course works on single-block machines, but can also be used on &eMultiblock Controllers&r like your &3Electronic Blast Furnace&r. But it's even more flexible than that: you can use it on &eany &bGregTech&e block that accepts transfer covers&r, as long as the controllable cover is placed on it first! This means it also works for things like &6Chests&r, &6Drums&r, and Multiblock inputs."
-				"{@pagebreak}"
-				"The cover works by detecting a &eredstone signal&r. By default, the entire machine will be disabled if a sufficiently strong signal is detected by the cover."
-				""
-				"When you open the Machine Controller's GUI with a &aScrewdriver&r, you will see several options for configuring its behavior:"
-				""
-				"The strength of the signal required to trigger the Machine Controller is configurable using the top slider."
-				""
-				"Another button allows you to select whether to control the whole machine (where applicable) or a specific cover. This lets you do things like stop moving items into a machine, but also allow the machine to continue working."
-				""
-				"Switching from &eNormal&r to &eInverted&r mode will make the Machine Controller instead disable the machine until it receives the requisite redstone signal. This is often preferable when working with &6Level Emitters&r to prevent machines from starting up if your &eME Network&r is offline."
-			]
-			id: "1C06BD3B0CC3681D"
-			rewards: [{
-				id: "0F782759F1D60871"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			tasks: [{
-				id: "3ACF0778B18516E0"
-				item: "gtceu:machine_controller_cover"
-				type: "item"
-			}]
-			x: -3.0d
-			y: -3.5d
+			x: 3.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"3B639F4061B00F1A"
-				"5C4E189A3E401566"
+				"34088AA67B081814"
 			]
 			description: [
 				"The &3Extruder&r is an alternative way to form shapes from metal. &aExtruder Shapes&r are used for telling an Extruder which shape to make."
@@ -1027,122 +887,29 @@
 				"&2There is also an LV version, but most of the Extruder's recipes must be run at MV or higher."
 			]
 			icon: "gtceu:mv_extruder"
-			id: "39F50550E5B616CF"
+			id: "6834CD685385AA9C"
 			rewards: [{
-				id: "6C46EE6E0C2B63DE"
+				id: "084AD72904C29470"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.75d
 			tasks: [{
-				id: "136622130CAAF287"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "gtceu:mv_extruder"
-							}
-							{
-								Count: 1b
-								id: "gtceu:hv_extruder"
-							}
-						]
-					}
-				}
-				title: "MV or HV Extruder"
+				id: "6233DCD06B45981F"
+				item: "gtceu:mv_extruder"
+				title: "Extruder"
 				type: "item"
 			}]
 			title: "&2Extruder"
-			x: -3.25d
-			y: -0.25d
+			x: -7.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["0D6C8FFD01BE5C21"]
-			description: [
-				"&9Phenol&r is produced as a byproduct from burning &6Coal&r or &6Logs&r in a &3Pyrolyse Oven&r."
-				""
-				"These boards will enable crafting the next tier of circuits."
+			dependencies: [
+				"18993A03580C518F"
+				"46BF737E82451156"
 			]
-			id: "61CA8EB458140388"
-			rewards: [{
-				id: "0D1D2B25A14E8B34"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "31FAE6BF916CCA58"
-				item: "gtceu:phenolic_circuit_board"
-				type: "item"
-			}]
-			x: -1.75d
-			y: 3.25d
-		}
-		{
-			description: ["The place for your very first chemical reactions, namely making some improved substrates."]
-			id: "212A2BFA81ADA51F"
-			rewards: [{
-				id: "26A4B2BEE66A6D19"
-				item: "kubejs:moni_quarter"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "3ECE7DE29063C2A8"
-				item: "gtceu:lv_chemical_reactor"
-				type: "item"
-			}]
-			title: "LV Chemical Reactor"
-			x: -1.75d
-			y: 5.0d
-		}
-		{
-			description: [
-				"&2Sodium Persulfate and Iron III Chloride&r are used to make cheaper &9Good Circuit Boards&r, as it cuts the Silver amount by a factor of four. They are also &9required&r to make &9Plastic Circuit Boards&r, and circuit boards afterwards."
-				""
-				"Making &aSodium Persulfate&r with &6Salt&r will yield &aHydrochloric Acid&r as a coproduct, which you may re-use to make &aIron III Chloride&r."
-				"Alternatively, the &aHydrogen&r byproduct when making &aIron III Chloride&r can be recycled back into &aHydrochloric Acid&r in a closed loop, requiring only &aChlorine&r and &aIron&r as inputs."
-				"The decision is entirely yours as there is no single best approach as of now. With more automation later in the game, Iron III Chloride will be the cheaper and more straightforward path."
-				""
-				"Sodium Persulfate&r can also be used in &9Ore Processing&r in the &3Chemical Bath&r to get various bonus outputs you would not normally obtain. It is completely optional, but pretty rewarding."
-			]
-			icon: "gtceu:sodium_persulfate_bucket"
-			id: "049BFDF2C8B75CB4"
-			rewards: [{
-				id: "0F3B3A604424E670"
-				item: "kubejs:moni_quarter"
-				type: "item"
-			}]
-			shape: "hexagon"
-			subtitle: "Iron The Third"
-			tasks: [
-				{
-					id: "537F7D728F19DDB2"
-					item: "gtceu:sodium_persulfate_bucket"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "6B9C8BE14C99C2CD"
-					item: "gtceu:iron_iii_chloride_bucket"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "62CB466CB038725C"
-					optional_task: true
-					type: "checkmark"
-				}
-			]
-			title: "&2Sodium Persulfate and Iron III Chloride"
-			x: -3.25d
-			y: 5.0d
-		}
-		{
 			description: [
 				"&6Stainless Steel&r will be your primary material for &6HV&r, in the same way that &6Aluminium&r was for MV and &6Steel&r was for LV."
 				""
@@ -1153,42 +920,47 @@
 				"You will need HV power to smelt this, which you can achieve with 2 &bMV &6Energy Hatches&r."
 			]
 			icon: "gtceu:stainless_steel_ingot"
-			id: "2734ABB474BEDAC7"
+			id: "6DC428C529E9A377"
 			rewards: [{
-				id: "54267B3D0028F599"
+				id: "2B5AA711A18B873E"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
+			shape: "pentagon"
+			size: 2.5d
 			tasks: [{
-				id: "2BBF839C01E6D21F"
+				id: "6189A3C7B47999C9"
 				item: "gtceu:stainless_steel_ingot"
 				type: "item"
 			}]
 			title: "Stainless Steel"
-			x: -8.5d
-			y: 5.5d
+			x: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1A30472430354F1E"]
 			description: ["An advanced component used for the Circuit Assembler."]
-			id: "6813788AD4C98B25"
+			id: "2956488A9683EE63"
 			rewards: [{
-				id: "1FBA4265C2C37787"
+				id: "3852E343733AD389"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "3DD80C16C0A854EF"
+				id: "57975B6842DB8246"
 				item: "gtceu:lv_emitter"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 6.5d
+			x: 3.0d
+			y: 14.0d
 		}
 		{
+			dependencies: [
+				"271EB93CD20C4BAE"
+				"3F194D79C3C4392C"
+			]
 			description: [
 				"The &bMV&3 Assembler&r allows you to craft &6Medium Voltage Coils&r, and your &3Laser Engraver&r can make &6Ultra Low Power ICs&r with a &6Sapphire Lens&r."
 				""
@@ -1198,214 +970,101 @@
 				""
 				"Note: For extracting energy from GT multiblock generators, you will need &6Dynamo Hatches&r instead. Those are crafted similarly to Energy Hatches, but with &6Springs&r in place of 1x Cables."
 			]
-			id: "66D99D06075080DC"
+			id: "46BF737E82451156"
 			rewards: [{
 				count: 2
-				id: "5CD173C203E29BED"
+				id: "4207B22ABB7D7E38"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "5FDAE53B202AD14A"
+				id: "2683DEC91F9846AC"
 				item: "gtceu:mv_energy_input_hatch"
 				type: "item"
 			}]
 			title: "&2MV Energy Hatches"
-			x: -14.75d
-			y: 5.5d
+			x: 7.5d
+			y: 8.0d
 		}
 		{
-			dependencies: ["5C4E189A3E401566"]
+			dependencies: [
+				"602612D7D9391D4C"
+				"34088AA67B081814"
+			]
 			description: ["&2With the MV Assembler, you can assemble a few necessary parts for the next Circuit tier."]
-			hide_dependency_lines: true
-			id: "1D2EC23C49DD7F90"
+			hide_dependency_lines: false
+			id: "271EB93CD20C4BAE"
 			rewards: [{
-				id: "7E29383636981069"
+				id: "1BD402B346A8F2C5"
 				item: "kubejs:moni_quarter"
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.75d
 			tasks: [{
-				id: "2B0A8D3CC102E585"
+				id: "0A57B4BD9D7179B3"
 				item: "gtceu:mv_assembler"
 				type: "item"
 			}]
 			title: "&2MV Assembler"
-			x: -16.0d
-			y: 7.0d
+			x: 7.5d
+			y: -2.5d
 		}
 		{
+			dependencies: [
+				"46BF737E82451156"
+				"66AB37E7B3214D3B"
+			]
 			description: [
 				"&6Silicon&r in its solid form is required to produce &6Transistors&r, which are required for &6HV Circuits&r. Notice that the recipe for a &6Silicon Ingot&r calls for &d2,273 K&r. This is why we built &6Kanthal Coils&r earlier - &6Cupronickel Coils&r can't reach that temperature."
 				""
 				"Directly heating &6Silicon Dust&r you get from Electrolyzing various materials is an option, but a slow and energy-hungry one. An alternative method is to obtain &6Silicon Dioxide Dust&r by repurposing &6Glass&r you're producing, and heating it with &6Carbon Dust&r. This produces &6Silicon Ingots &dover 5x&r faster, with a side of &eCarbon Monoxide&r for use in various chemical processes."
 			]
-			id: "257A79657E661FA3"
+			id: "106AB5CA1ACAE179"
 			rewards: [{
-				id: "576C848C62EC2FE7"
+				id: "5669F35D866527F9"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "27CB39DDF99689C0"
+				id: "2FCDCD4EF6DEEB59"
 				item: "gtceu:silicon_ingot"
 				type: "item"
 			}]
-			x: -17.25d
+			x: 9.5d
 			y: 8.0d
 		}
 		{
+			dependencies: [
+				"106AB5CA1ACAE179"
+				"0381464BDF6B67E5"
+			]
 			description: [
 				"&6Transistors&r are semiconductors that can amplify or switch electrical signals and power. They're probably one of the most important inventions of the 20th century."
 				""
 				"You're going to use them as a component for better circuits. This one is a bit pricey, requiring &2PE, Silicon Plates and Fine Tin Wire."
 			]
 			icon: "gtceu:transistor"
-			id: "039A66F9FBE2D957"
+			id: "4A94431A297D3D5A"
 			rewards: [{
-				id: "28D9261498D2E298"
+				id: "3BD2419C087DD343"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "678B8B0A564D840A"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "gtceu:transistors"
-					}
-				}
-				title: "Any #gtceu:transistors"
+				id: "786E18E93172D8A5"
+				item: "gtceu:transistor"
 				type: "item"
 			}]
 			title: "&2Transistors"
-			x: -17.25d
-			y: 9.5d
-		}
-		{
-			description: [
-				"&2Sodium Potassium is a mix of… take a guess."
-				""
-				"&2It's used in the construction of HV and above Energy and Dynamo hatches."
-			]
-			hide_dependency_lines: true
-			icon: "gtceu:sodium_potassium_bucket"
-			id: "501E2FDCB38B6CB1"
-			rewards: [{
-				id: "5EE889B235F9A6B2"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "22DE295A54E937C8"
-					item: "gtceu:sodium_potassium_bucket"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "1761BBD231590C40"
-					optional_task: true
-					type: "checkmark"
-				}
-			]
-			title: "&2Sodium Potassium"
-			x: -5.5d
-			y: 17.5d
-		}
-		{
-			description: [
-				"&9Vinyl Chloride&r is an industrial chemical made from chlorinating &9Ethylene&r (adding &9Chlorine&r at high temperature) in a &3Chemical Reactor&r. &9Ethane&r can be used as an alternative reagent."
-				""
-				"It is used to create the plastic &9Polyvinyl Chloride&r, most well known as PVC. While it deviates from reality, in GregTech you chemically react Vinyl Chloride and &9Oxygen&r to polymerize it into PVC. "
-				""
-				"Later, you can use &9Titanium Tetrachloride&r to catalyze this reaction as well for greater yield."
-				""
-				"You'll only need to solidify this into sheet form. If you want PVC pipes too, you can pulverise the sheet into dust and use that in the extruder, or you can solidify it into bars separately."
-				""
-				"&6PVC Sheets&r are superior to &6Polyethylene Sheets&r for making plastic substrates, producing twice as many &6Plastic Boards&r per craft."
-			]
-			id: "0D31C42AC77B9201"
-			rewards: [{
-				id: "22B487BC82C9E5B6"
-				item: "kubejs:moni_quarter"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "435E633880B18047"
-				item: "gtceu:polyvinyl_chloride_plate"
-				type: "item"
-			}]
-			title: "Polyvinyl Chloride"
-			x: -6.75d
-			y: 15.75d
-		}
-		{
-			dependencies: ["6D434F3B0E720A5A"]
-			dependency_requirement: "one_completed"
-			description: [
-				"&9Ethylene&r is a hydrocarbon obtained from &9Oil Processing&r, or by dehydrating &9Ethanol&r with &9Sulfuric Acid&r in a &3Chemical Reactor&r. Choose a method that works for you:"
-				""
-				"- The &9Ethanol&r route allows you to use your existing &6Sugarcane&r farm to produce &9Ethylene&r. However, the recipes require &bMedium Voltage&r machines to run."
-				""
-				"- The &9Oil Processing&r route requires &2only LV machines&r, but you will have to source &9Oil&r, or its variants, from somewhere. &2Severely Steam-Cracked Light Fuel&r is most efficient with &9Oil and Heavy Oil&r. &2Severely Steam-Cracked Naphtha&r is more efficient when you are using &9Raw Oil and Light Oil&r."
-				""
-				"It is an extremely important chemical in the production of plastics, as you'll need &9Ethylene&r in your production of &9Polyethylene (PE)&r, &9Polyvinyl Chloride (PVC)&r, and can be used in the production of &9Styrene-Butadiene Rubber (SBR)&r, the best form of rubber."
-			]
-			icon: "gtceu:ethylene_bucket"
-			id: "322BA11F8F4B647A"
-			rewards: [{
-				id: "3C92FF6C9607532E"
-				item: "kubejs:moni_quarter"
-				type: "item"
-			}]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					id: "640FE4E1A54CE843"
-					item: "gtceu:ethylene_bucket"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "1E8AA0FED59FA649"
-					optional_task: true
-					type: "checkmark"
-				}
-			]
-			title: "&2Ethylene"
-			x: -6.75d
-			y: 14.5d
-		}
-		{
-			description: [
-				"&6Sulfur&r will be used in a variety of upcoming chemical reactions."
-				""
-				"It can be electrolyzed easily from &6Sphalerite&r (which also provides &6Gallium&r), &6Cinnabar&r, and &6Pyrite&r. Alternately, Sulfur can be acquired through &bHNN&r in Normal Mode."
-			]
-			id: "5BBBA7B347F27DF4"
-			rewards: [{
-				id: "66593D6AC4BBB8E1"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "46AF8A1C73F6339F"
-				item: "gtceu:sulfur_dust"
-				type: "item"
-			}]
-			title: "Sulfur"
-			x: -5.5d
-			y: 10.5d
+			x: 6.0d
+			y: 11.5d
 		}
 		{
 			description: [
@@ -1414,15 +1073,16 @@
 				"The Brewery is a &overy&r slow machine, but it requires almost no power. Building &2many Breweries&r is necessary to brew enough Biomass for plastics. &2An alternative and more resource efficient way of making biomass is with a Pyrolyse Oven, Water, and Bio Chaff."
 			]
 			icon: "gtceu:mv_brewery"
-			id: "7358956AE3BFE0B0"
+			id: "44F5611F01842B14"
 			rewards: [{
-				id: "232046D6D2550E31"
+				id: "6D5B146203F4C0C8"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "44DF1E043050169A"
+				id: "7F0B221027101AEB"
 				item: {
 					Count: 1
 					id: "itemfilters:or"
@@ -1447,34 +1107,38 @@
 				type: "item"
 			}]
 			title: "Brewery"
-			x: -3.0d
-			y: 14.5d
+			x: -20.125d
+			y: -4.8125d
 		}
 		{
-			dependencies: ["5C4E189A3E401566"]
+			dependencies: ["34088AA67B081814"]
 			description: [
 				"Here comes the chemistry."
 				""
 				"It might seem crazy right now, but you'll want a dedicated &3Chemical Reactor&r for a large fraction of the chemicals you want to process. You probably want to hold off on doing that until you've got a solid base with autocrafting though… it stings a lot less when you can just request crafts of Chemical Reactors from your AE2 system. Additionally, &3Large Chemical Reactors&r are easier to upgrade in the future."
 			]
-			id: "2620155CAF5B6872"
+			id: "65D10965B9364429"
 			rewards: [{
-				id: "258DBFDF3EC36C83"
+				id: "562F12503F47CB26"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "45AD73A6E171433D"
+				id: "33C07BEE839882DE"
 				item: "gtceu:mv_chemical_reactor"
 				type: "item"
 			}]
 			title: "MV Chemical Reactor"
-			x: -4.75d
-			y: 14.5d
+			x: 4.5d
+			y: -5.0d
 		}
 		{
-			dependencies: ["5BE3E37772FAF6CB"]
+			dependencies: [
+				"5BE3E37772FAF6CB"
+				"65D10965B9364429"
+			]
 			description: [
 				"[\"\",{\"text\":\"This is an important part of a Processing Line. Visit the \"},{\"color\":\"yellow\",\"underlined\":true,\"text\":\"Renewable Production\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"055C0B43FE14258F\"}},{\"text\":\" tab to have more info, useful tips, and a visual representation of how to passively automate this.\"}]"
 				""
@@ -1488,168 +1152,48 @@
 			]
 			disable_toast: true
 			hide_until_deps_visible: true
-			id: "5400BA8DF23BA05A"
-			optional: true
+			id: "061F63EC93B106E9"
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
-				id: "401FC429AD4D99F5"
+				id: "397F08FCB4C337BC"
 				item: "kubejs:resonant_clathrate"
 				type: "item"
 			}]
-			x: -4.75d
-			y: 12.75d
-		}
-		{
-			description: [
-				"Your &3Chemical Reactors&r will be making a lot of different fluids. You'll need to manage the logistics of routing and storing all the different fluids you're automating."
-				""
-				"Wherever possible, having one Chemical Reactor output directly into another machine that needs its output chemical saves you from having to figure out additional storage and routing. &aFluid Filters&r and &aPump covers&r are very useful for moving fluids around a compact processing pipeline."
-				""
-				"But what about the final output fluids that you need elsewhere?"
-				"{@pagebreak}"
-				"One option is to use the output tanks of the Chemical Reactors as a small storage buffer, letting it back up and stop crafting automatically. A &aStorage Bus&r on the machine will expose the fluid to your ME Network. Whenever you need some of this fluid, your AE2 system will pull the needed fluid out and the machine will resume processing."
-				""
-				"There's some catches with this approach though. First is that a &aStorage Bus&r is bidirectional by default. You will want to set the Storage Bus to &eExtract Only&r so AE doesn't try to store random fluids and items in the Chemical Reactor, and you may want to &ereduce the priority&r of the Storage Bus as well: this will signal to AE that you want it to remove fluids from that location first. Also, if multiple fluids are produced, &ethe machine will not resume processing if it doesn't have room for all fluid outputs&r."
-				""
-				"When you get access to them, it's probably just better to use single-fluid-formatted &aFluid Storage Cells&r and dump outputs into AE via Interfaces. You can fill up the cells, then pull the fluids out wherever else you need them. An alternative to this is storage buses on &3Gregtech Tanks and Drums&r."
-			]
-			icon: "gtceu:mv_electric_pump"
-			id: "4C2360FAE32D7C70"
-			shape: "hexagon"
-			tasks: [{
-				id: "42C9CB03B34333F4"
-				type: "checkmark"
-			}]
-			title: "Fluid Logistics"
-			x: -5.5d
-			y: 13.75d
+			x: 7.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
-				"5C4E189A3E401566"
-				"1510DC51CDC3F609"
+				"7842EC1C389C4B7E"
+				"34F0E007CE9976C0"
 			]
-			description: [
-				"If you are distilling Ethanol, you now need an MV Distillery."
-				""
-				"&rThe &3Distillery&r is a single-block machine which only outputs one distillate out of several and &cdiscards&r the rest. You can use this now to get &9Ethanol&r from &9Biomass&r, or to selectively distill &9Oil&r in multiple steps to &9Ethylene&r. Its advantage over the full Tower, apart from cost, is its &9energy efficiency&r. Therefore, it is recommended for fluids with only one useful output, like &9Biomass&r, &9Diluted Sulfuric Acid&r, and &9Diluted Hydrochloric Acid&r."
-				""
-				"However, the Distillation Tower is recommended for advanced chemistry, as most things have more than one important output: &9Fermented Biomass&r, &9Charcoal Byproducts&r from your &3Pyrolyse Oven&r, and the entire line of petrochemicals from &9Oil&r, to name a few."
-				""
-				"You're going to need it soon!"
-			]
-			icon: "gtceu:mv_distillery"
-			id: "58A55031E758FBBF"
-			rewards: [{
-				id: "0F5BE11EC245376F"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "7705555ED05A1D40"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "gtceu:lv_distillery"
-							}
-							{
-								Count: 1b
-								id: "gtceu:mv_distillery"
-							}
-							{
-								Count: 1b
-								id: "gtceu:hv_distillery"
-							}
-						]
-					}
-				}
-				title: "LV, MV, or HV Distillery"
-				type: "item"
-			}]
-			title: "&2Distillery"
-			x: -6.75d
-			y: 11.75d
-		}
-		{
-			dependencies: ["5B0200011DF8E1B6"]
-			description: [
-				"You'll need &9Chlorine&r at this point. It is an important ingredient in many chemical processes, and you can currently get it from electrolyzing either &6Salt&r or &6Rock Salt&r."
-				""
-				"&2Later, you can use Fluid Rigs or break down Ghast Tears to obtain Salt Water, and electrolyze it to Chlorine. "
-				""
-				"&rUsing Fluid Rigs is the best way to obtain mass amounts of Chlorine."
-			]
-			icon: "gtceu:chlorine_bucket"
-			id: "507DF4323AA0214B"
-			rewards: [{
-				id: "4A11D7153C9B7B36"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "3CDD69BF0FA390D2"
-					item: "gtceu:chlorine_bucket"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "4139DF73705E968D"
-					optional_task: true
-					type: "checkmark"
-				}
-			]
-			title: "&2Chlorine"
-			x: -5.5d
-			y: 15.75d
-		}
-		{
-			description: ["A pair of &6Double-Layer RF Capacitors&r combined with some &6Vibrant Alloy&r and &6Glowstone&r creates an &6Octadic RF Capacitor&r, which is a tier three &bEnder IO&r capacitor."]
-			id: "3CF3976A4A4F1256"
-			rewards: [{
-				id: "553BD8341913437B"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "355A0A5C79AE19B7"
-				item: "enderio:octadic_capacitor"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 17.5d
-		}
-		{
-			dependencies: ["7842EC1C389C4B7E"]
 			description: [
 				"Combining &6Basic RF Capacitors&r with some &6Coal Dust&r and &6Energetic Alloy&r produces a &6Double-Layer RF Capacitor&r."
 				""
 				"This is a tier two capacitor. Higher tier RF Capacitors will make &bEnder IO&r machines process faster and depending on the machine will expand their capabilities further (like area of effect)."
 			]
-			id: "0FC85A3B691E7B3D"
+			id: "08C1BBB4754D2251"
 			rewards: [{
-				id: "1EBE70D19C496B20"
+				id: "45174CF8EF1A8F10"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
-			shape: "hexagon"
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
-				id: "1750327D1430F62C"
+				id: "3C1119D81A6AFE30"
 				item: "enderio:double_layer_capacitor"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 16.0d
+			x: -2.5d
+			y: -5.0d
 		}
 		{
-			dependencies: ["1BC6DDC2D50F9C46"]
+			dependencies: [
+				"1BC6DDC2D50F9C46"
+				"66AB37E7B3214D3B"
+			]
 			description: [
 				"Overclocking aside, as you continue to progress in &5Monifactory&f, materials made in the &3Electric Blast Furnace&f will take longer to complete. &eMore advanced coils allow for the furnace to &eget hot enough to process more advanced materials&f, &2and they also grant energy efficiency bonuses and speed bonuses to overclocking.&r"
 				""
@@ -1659,57 +1203,59 @@
 				""
 				"&2As a reminder, all blocks and hatches can be shared across EBFs, except Maintenance!"
 			]
-			id: "566431D9B3EF0293"
+			id: "0608D4491F1881F6"
 			rewards: [{
-				id: "3BB4BEFB2AC3E80E"
+				id: "5434D833A0688ADB"
 				item: "kubejs:moni_quarter"
 				type: "item"
 			}]
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
 				count: 4L
-				id: "534F72C3A8F0E270"
+				id: "296AB5330F5A6347"
 				item: "gtceu:electric_blast_furnace"
 				type: "item"
 			}]
 			title: "&2More Blast Furnaces"
-			x: 1.0d
-			y: 7.5d
+			x: 11.8125d
+			y: 3.5d
 		}
 		{
-			dependencies: ["3B639F4061B00F1A"]
 			description: [
 				"All this &9Phenol&r needed for MV circuits and all the &6Steel&r needed for everything else may be putting stress onto your coal supply, so it may be worth looking into building a &9Greenhouse&r, and converting &6Wood&r into &6Charcoal&r to help solve the issue."
 				""
 				"Providing it with &6Fertilizer&r will significantly increase its output."
 			]
-			id: "0F03BA1CD015146B"
+			id: "5EA6AEC916274E7A"
 			rewards: [{
-				id: "1AF5BDF864A31B38"
+				id: "24DE363495D7A183"
 				item: "kubejs:moni_quarter"
 				type: "item"
 			}]
+			size: 2.0d
 			tasks: [{
-				id: "4C1880C33F788DC0"
+				id: "5830FF4F730B45CD"
 				item: "gtceu:greenhouse"
 				type: "item"
 			}]
 			title: "&9Infiniter Wood"
-			x: -3.25d
-			y: 1.5d
+			x: -20.875d
+			y: -6.9375d
 		}
 		{
 			description: ["Placing a &9Wireless Charger&r in an area that you frequent (such as where you do your crafting) will ensure that your RF-based items are always topped off on energy. &4Does not charge EU-based items!&r"]
 			hide_dependency_lines: true
-			id: "429EAE0FEA98CE89"
+			id: "6DB406E222B82388"
 			rewards: [{
-				id: "7CF4371856D78553"
+				id: "0CDE23B1A7B0CE4D"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
+			size: 1.75d
 			subtitle: "Because waiting for items to charge is so last version"
 			tasks: [{
-				id: "4FDCEABD1DC08BCE"
+				id: "6B208C4142FE5102"
 				item: {
 					Count: 1
 					id: "itemfilters:or"
@@ -1729,8 +1275,8 @@
 				type: "item"
 			}]
 			title: "&9Charging Items Wirelessly"
-			x: 1.0d
-			y: 16.0d
+			x: -23.625d
+			y: -3.0625d
 		}
 		{
 			dependencies: ["64ABEB1EF9F81EA4"]
@@ -1741,106 +1287,69 @@
 			]
 			hide_until_deps_visible: true
 			icon: "steamadditions:steam_separator"
-			id: "50DDEBD67B4839D6"
+			id: "3519798492631FCB"
 			optional: true
 			rewards: [{
 				count: 6
-				id: "79EB8DD1B5995958"
+				id: "6EC7BE5EEEE4F987"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
+			size: 2.0d
 			tasks: [
 				{
-					id: "7ADA10C48067C637"
+					id: "5AADA73817B48DD1"
 					item: "steamadditions:steam_separator"
 					type: "item"
 				}
 				{
 					count: 18L
-					id: "53C541315B8551FD"
+					id: "2BF5825EBA2F4085"
 					item: "gtceu:steam_machine_casing"
 					type: "item"
 				}
 				{
-					id: "4397E75E72148C97"
+					id: "682721D3D83A2F21"
 					item: "gtceu:steam_input_bus"
 					type: "item"
 				}
 				{
-					id: "491756E8F44E914B"
+					id: "2884485AB977AB93"
 					item: "gtceu:steam_output_bus"
 					type: "item"
 				}
 				{
-					id: "6CF98AC2F0F6C7E3"
+					id: "55143429BCD6CB54"
 					item: "gtceu:steam_input_hatch"
 					type: "item"
 				}
 			]
 			title: "&9Steam Separator"
-			x: -11.5d
-			y: -2.25d
+			x: -21.375d
+			y: -9.1875d
 		}
 		{
-			dependencies: ["3B639F4061B00F1A"]
+			dependencies: [
+				"5C4E189A3E401566"
+				"3054D3CE8F49AB20"
+			]
 			description: ["Now that you have some &6MV circuits&r, you can make a &6Factory Augment&r that lets you &2smelt multiple items at once&r with your furnaces!"]
-			id: "27EFD03409DB0979"
+			id: "262D31EC421FDA07"
 			optional: true
+			shape: "diamond"
+			size: 1.5d
 			subtitle: "Multi smelter, sort of!"
 			tasks: [{
-				id: "6FB077ED51978B4F"
+				id: "0BA048C21D764AAC"
 				item: "ironfurnaces:augment_factory"
 				type: "item"
 			}]
 			title: "Factory Augment"
-			x: -5.75d
-			y: 0.0d
+			x: 0.0d
+			y: -10.0d
 		}
 		{
-			description: ["&6Inductors&r, known as &2Small Coils&r in other versions of GregTech, are another circuit component you will need. For the best results, use &6Nickel Zinc Ferrite&r and &6Annealed Copper&r to make these. But depending on which setups you build first, you may not need to make many of the basic version over the SMD version."]
-			id: "183B3846CB759098"
-			shape: "hexagon"
-			tasks: [{
-				id: "71AA40FF97ED3E56"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "gtceu:inductors"
-					}
-				}
-				title: "Any #gtceu:capacitors"
-				type: "item"
-			}]
-			title: "Inductors"
-			x: -11.5d
-			y: 16.0d
-		}
-		{
-			dependencies: ["74935A3553451178"]
-			description: [
-				"&6Empty Spray Cans&r can be filled with the liquid form of any color dye in a &3Canner&r. Once filled, they can dye any dye-able block (such as &6wool&r or &bAE2 &6cables&r) by simply right clicking. Cans alternatively can also be filled with solvent, causing them to un-dye clicked blocks."
-				""
-				"Hold shift when dyeing blocks to dye multiple connected blocks at once!"
-				""
-				"In addition to dye-able blocks, &bGregTech&r &6wires&r, &6cables&r, &6machines&r, &6hatches&r and &6buses&r can be dyed."
-				""
-				"Importantly, &edyed &bGT&e hatches/buses behave differently than when undyed&r. When dyed, they will share their contents with all other hatches/buses on the multi that are dyed the same color or undyed. Hatches/buses of different colors will not share contents. This can be quite helpful when you need to have separate 'groups' of hatches/buses on a multiblock, such as when dealing with different program circuits."
-			]
-			hide_dependency_lines: true
-			id: "22C66A54C0464461"
-			size: 1.5d
-			subtitle: "More than just colors!"
-			tasks: [{
-				id: "24185078C145721F"
-				item: "gtceu:empty_spray_can"
-				type: "item"
-			}]
-			title: "Spray Painting"
-			x: 1.0d
-			y: 11.5d
-		}
-		{
+			dependencies: ["46BF737E82451156"]
 			description: [
 				"A more advanced type of &6Silicon Boule&r, formed by doping the &6Silicon&r crystal lattice with &6Phosphorus&r."
 				""
@@ -1848,23 +1357,25 @@
 				""
 				"Circuit Wafers can be made far more efficiently with these doped Silicon Wafers, but they are also needed for some more advanced types of Circuit Wafers that can't be engraved onto the basic ones."
 			]
-			id: "516ED01CB68A2F10"
+			id: "247DA3ED37536BBB"
 			rewards: [{
-				id: "69CB7B905F2DA753"
+				id: "6A0CFEC55F43E21E"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
-			shape: "hexagon"
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
-				id: "35C69FBA8F804FF7"
+				id: "3A25C60AE0DE7B63"
 				item: "gtceu:phosphorus_boule"
 				type: "item"
 			}]
 			title: "&2Phosphorus Doped Silicon Boule"
-			x: -17.25d
-			y: 3.25d
+			x: 6.0d
+			y: 9.5d
 		}
 		{
+			dependencies: ["2956488A9683EE63"]
 			description: [
 				"This &3Personal Shrinking Device&r can grow or shrink your size."
 				""
@@ -1872,10 +1383,11 @@
 				""
 				"Very useful for fitting between cables and pipes!"
 			]
-			id: "27C99086A108B86F"
-			shape: "hexagon"
+			id: "0476D1E49AC5DE82"
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
-				id: "65C2F19E81414FFE"
+				id: "40E90CA40E508827"
 				item: {
 					Count: 1
 					id: "shrink:shrinking_device"
@@ -1883,11 +1395,14 @@
 				}
 				type: "item"
 			}]
-			x: -3.25d
-			y: 6.5d
+			x: 6.0d
+			y: 14.0d
 		}
 		{
-			dependencies: ["5C4E189A3E401566"]
+			dependencies: [
+				"4F704D16A44DA522"
+				"34088AA67B081814"
+			]
 			description: [
 				"This alloy is made from &2mixing 2 Gold Dust, 1 Redstone, and 1 Glowstone Dust in a Mixer, creating Energetic Alloy Dust,&r and putting it in your new &3Electric Blast Furnace&r."
 				""
@@ -1902,88 +1417,32 @@
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
 				id: "4206CF1D603A62EE"
 				item: "gtceu:energetic_alloy_ingot"
 				type: "item"
 			}]
-			x: -25.5d
-			y: -7.5d
+			x: -4.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
-				"47094A5717952699"
-				"134AD7825E3324B4"
-				"68897FC5F720BB4F"
+				"3054D3CE8F49AB20"
+				"5BE3E37772FAF6CB"
+				"3AB0402B19DD5BA8"
 			]
-			description: [
-				"This pack has &aSnad&r, which is simply a sand-like block that instantly grows sugar cane/cactus on top of it when it receives either a block update or a redstone update."
-				""
-				"The sugar cane it produces can be used as fuel for your boilers, and later you can even brew &9Biomass&r with it."
-				""
-				"This quest calls for a &aRedstone Clock&r because it updates Snad even on the fastest setting - vanilla Observer clocks pulse too quickly."
-				""
-				"To harvest the sugar cane, you can use a piston and an observer."
-				""
-				"For now, a &3Vacuum Chest&r should help keep the floor clean, and will cause less lag than Hoppers. A &aVoid Upgrade&r in a &6Storage Drawer&r will automatically delete any items that overflow the drawer's capacity, so it's a good way to ensure you don't crash your server from accumulating a massive sugar cane pile."
-			]
-			hide_until_deps_visible: true
-			icon: "snad:snad"
-			id: "05CD1E5E4196904F"
-			optional: true
-			shape: "hexagon"
-			subtitle: "Yes, Snad."
-			tasks: [
-				{
-					id: "5C165C5AB8181D56"
-					item: {
-						Count: 1
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "snad:red_snad"
-								}
-								{
-									Count: 1b
-									id: "snad:snad"
-								}
-							]
-						}
-					}
-					title: "Any Snad"
-					type: "item"
-				}
-				{
-					id: "2702ADEE8AABD50C"
-					item: "enderio:vacuum_chest"
-					type: "item"
-				}
-				{
-					id: "38846B69D0508221"
-					item: "redstoneclock:redstone_clock"
-					type: "item"
-				}
-				{
-					id: "5BC4757264D675A3"
-					item: "functionalstorage:void_upgrade"
-					type: "item"
-				}
-			]
-			title: "Snad"
-			x: -29.0d
-			y: -2.25d
-		}
-		{
 			description: [
 				"&6Pulsating Dust&r is a mysterious magical material that taps into the power of Ender. It has all sorts of strange (and potentially dangerous) applications, including the ability to make &6Pulsating Iron&r and &6Ender Pearls&r."
 				""
 				"Your first source of Pulsating Dust is &6Uraninite&r, which you can get from &6Uraninite Ore&r. Later on, you'll be able to produce Pulsating Dust by smelting &6Resonant Clathrates&r."
 			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
 			icon: "kubejs:pulsating_dust"
 			id: "2AC253B1E7B4CF77"
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [
 				{
 					id: "16075D61BF7521ED"
@@ -1997,14 +1456,16 @@
 				}
 			]
 			title: "Pulsating Dust"
-			x: -27.5d
-			y: -1.25d
+			x: -9.5d
+			y: -2.5d
 		}
 		{
+			dependencies: ["2AC253B1E7B4CF77"]
 			description: ["If you can't find one otherwise, &6Ender Pearls&r can be crafted using Pulsating Dust and a &6Diamond&r in an &3Alloy Smelter&r."]
 			icon: "gtceu:pulsating_alloy_ingot"
 			id: "64A63953631D1EC0"
-			shape: "hexagon"
+			shape: "diamond"
+			size: 1.5d
 			subtitle: "A mysterious alloy, made from &6Pulsating Dust&r and &6Iron&r."
 			tasks: [
 				{
@@ -2019,11 +1480,14 @@
 				}
 			]
 			title: "Pulsating Iron and Ender Pearls"
-			x: -29.0d
+			x: -9.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["5BE3E37772FAF6CB"]
+			dependencies: [
+				"5BE3E37772FAF6CB"
+				"2AC253B1E7B4CF77"
+			]
 			description: [
 				"&6&6String&r and &6Coal Dust&r can be baked together into &6Carbon Fiber Mesh&r in an &3Alloy Smelter&r."
 				""
@@ -2039,6 +1503,7 @@
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [
 				{
 					id: "14D7A9FBB2F2219E"
@@ -2052,23 +1517,26 @@
 				}
 			]
 			title: "Pulsating Mesh"
-			x: -26.0d
-			y: 0.0d
+			x: -9.5d
+			y: -5.0d
 		}
 		{
+			dependencies: ["05543F4B1272A156"]
 			description: ["&6Dark Steel&r is made by alloying &6Obsidian&r and &6Steel&r together in an &3Alloy Smelter&r. Later, in &bMV&r, you can use &6Void Crystal&r instead of Obsidian."]
 			id: "365ED040C37B6C99"
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
 				id: "0E04F46D74FB9B83"
 				item: "gtceu:dark_steel_ingot"
 				type: "item"
 			}]
 			title: "Dark Steel"
-			x: -29.0d
-			y: 2.0d
+			x: -7.0d
+			y: -7.5d
 		}
 		{
+			dependencies: ["365ED040C37B6C99"]
 			description: [
 				"The main purpose for this device is to turn &6Certus Quartz&r into &6Charged Certus Quartz&r."
 				""
@@ -2086,14 +1554,15 @@
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
 				id: "64E6AFA09E242B4C"
 				item: "ae2:charger"
 				type: "item"
 			}]
 			title: "Charging Quartz"
-			x: -27.75d
-			y: 3.0d
+			x: -9.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["6E63E7FEC6EA7F63"]
@@ -2144,6 +1613,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [
 				{
 					count: 4L
@@ -2159,11 +1629,14 @@
 				}
 			]
 			title: "&9Laser Nodes and Item Cards&r"
-			x: -27.5d
-			y: 0.0d
+			x: -18.8125d
+			y: -5.9375d
 		}
 		{
-			dependencies: ["5BE3E37772FAF6CB"]
+			dependencies: [
+				"5BE3E37772FAF6CB"
+				"365ED040C37B6C99"
+			]
 			description: [
 				"Once you have obtained your first pieces of &6Dark Steel&r, travel to the &bNether&r becomes available."
 				""
@@ -2176,20 +1649,20 @@
 			]
 			hide_until_deps_visible: true
 			id: "4F704D16A44DA522"
-			optional: true
 			rewards: [{
 				id: "446AEC958A7886BF"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
 				id: "3D23E8A6DA240F21"
 				item: "telepastries:nether_cake"
 				type: "item"
 			}]
-			x: -30.0d
-			y: 1.0d
+			x: -4.5d
+			y: -5.0d
 		}
 		{
 			description: [
@@ -2203,19 +1676,784 @@
 				""
 				"Later, you can use a &3Rock Breaker&r at voltage &aHV&r or higher to make &6Obsidian&r without spending &6Lava&r!"
 			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
 			id: "05543F4B1272A156"
 			rewards: [{
 				id: "75B2172222286C86"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
+			shape: "hexagon"
+			size: 1.75d
 			tasks: [{
 				id: "44B9A4616C30BABA"
 				item: "minecraft:obsidian"
 				type: "item"
 			}]
-			x: -30.0d
-			y: 3.0d
+			x: -4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"6197C51E04761371"
+				"2CA6B1580E06B64F"
+			]
+			description: [
+				"The &6Machine Controller&r is a cover that manages the operation of &bGregTech&r machines, similar to a &aSoft Mallet&r. These are crucial for &epassive automation&r, where a machine is dedicated to keeping something in stock for you."
+				""
+				"\"Machines\" here is broader than you might think. It of course works on single-block machines, but can also be used on &eMultiblock Controllers&r like your &3Electronic Blast Furnace&r. But it's even more flexible than that: you can use it on &eany &bGregTech&e block that accepts transfer covers&r, as long as the controllable cover is placed on it first! This means it also works for things like &6Chests&r, &6Drums&r, and Multiblock inputs."
+				"{@pagebreak}"
+				"The cover works by detecting a &eredstone signal&r. By default, the entire machine will be disabled if a sufficiently strong signal is detected by the cover."
+				""
+				"When you open the Machine Controller's GUI with a &aScrewdriver&r, you will see several options for configuring its behavior:"
+				""
+				"The strength of the signal required to trigger the Machine Controller is configurable using the top slider."
+				""
+				"Another button allows you to select whether to control the whole machine (where applicable) or a specific cover. This lets you do things like stop moving items into a machine, but also allow the machine to continue working."
+				""
+				"Switching from &eNormal&r to &eInverted&r mode will make the Machine Controller instead disable the machine until it receives the requisite redstone signal. This is often preferable when working with &6Level Emitters&r to prevent machines from starting up if your &eME Network&r is offline."
+			]
+			id: "3D02F38D7B2E8F37"
+			rewards: [{
+				id: "5DCBAE44BAAECD42"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "515AA5FF03855E88"
+				item: "gtceu:machine_controller_cover"
+				type: "item"
+			}]
+			x: -19.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34088AA67B081814"]
+			description: [
+				"&2Fluid Rigs will harvest fluids from underground fluid veins. Note that the fluid veins are simply simulated and don't exist in the world. &r"
+				""
+				"Shift-right-click while holding the &3Prospector's Scanner&r to set it to fluid mode, then right click it in order to see the type and amount of fluid underground and to check the depletion state of the vein. The first number represents the base amount of fluid extracted per second. You can also check the &eFluid Vein Information EMI&r page for information on where they spawn."
+				""
+				"In the &eOverworld&r, it can harvest: &9Oil, Light Oil, Heavy Oil, Raw Oil, Natural Gas&r"
+				"&6Salt Water&r is available as well, but only in Ocean biomes."
+				""
+				"In the &eNether&r: &eLava, Natural Gas&r"
+				""
+				"On the &eMoon&r: &9Deuterium, Helium-3&r"
+				""
+				"In the &eVoid&r: &9Oil, Raw Oil&r"
+				""
+				"As Fluid Rigs work, they will deplete the vein under them, reducing their yields. When a vein is depleted, it still yields a small amount of its fluid. The first tier of Fluid Rig takes &9100,000 operations&r to deplete a vein. Higher tier Fluid Rigs harvest fluids far faster and deplete veins slower."
+			]
+			icon: "gtceu:mv_fluid_drilling_rig"
+			id: "2F04FA8D3E15E375"
+			rewards: [{
+				id: "62433A6A37041DE1"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "47671DF3041B45B2"
+					item: "gtceu:mv_fluid_drilling_rig"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "47241D10077393C2"
+					item: "gtceu:solid_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "7B6BD324D68C5B7F"
+					item: "gtceu:steel_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7B6551F5880BED06"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2891E51789BADFAC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2Fluid Rig"
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["271EB93CD20C4BAE"]
+			description: [
+				"Time to upgrade your &3Electric Blast Furnace&r! &6Kanthal&r is the second coil material available, increasing your EBF's operating temperature to &a2700K&r so it can process more advanced materials."
+				""
+				"&6Kanthal Coils&r are required primarily for producing &6Silicon&r (for Circuit parts), and &6Titanium&r (for &5EV&r machines). An &bMV &3Assembler&r is required to produce them, and they require &62x Kanthal Wire&r, &6Aluminium Foil&r, and &9Liquid Copper&r."
+				""
+				"&2In GTm, using higher-tier coils provides some bonuses to their multiblocks.&r For the &3Electric Blast Furnace&r, running recipes hotter than required can reduce the energy cost and time taken. The &atemperature&r of the EBF depends on the coil used and the voltage it is running at. For Kanthal Coils, this means that recipes you could run with &6Cupronickel Coils&r will save &95%&r energy."
+				""
+				"Refer to the coil tooltip and EBF controller tooltip for the other bonuses provided."
+			]
+			id: "66AB37E7B3214D3B"
+			rewards: [{
+				id: "036B91482866C760"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				count: 16L
+				id: "686D2BB232D74D99"
+				item: "gtceu:kanthal_coil_block"
+				type: "item"
+			}]
+			title: "Kanthal Coil Blocks"
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"5BE3E37772FAF6CB"
+				"365ED040C37B6C99"
+				"1F98D0CA93D24D31"
+			]
+			description: [
+				"A &3Simulation Chamber&r from &bHostile Neural Networks&r (&bHNN&r) allows you to farm mobs in a totally environmentally (and server) friendly way!"
+				""
+				"Simulated mobs can even be used to provide you with many of the basic resources you'll need (such as &6iron&r, &6gold&r, &6tin&r, &6copper&r, &6diamonds&r and much more!), through pristine matter."
+				""
+				"Setting up &bHNN&r automation during the early game is &avery important&r as it gives you access to infinite quantities of many resources!"
+				""
+				"&3Simulation Chambers&r are not sided, so you can input and output from any side."
+				""
+				"&9You no longer need to train &6data models&9, all &6data models&9 start out as Self Aware!"
+				""
+				"Yes, you can also use it for generating power &ousing &6Diamonds&r."
+			]
+			hide_until_deps_visible: true
+			id: "3860782682D89DAE"
+			optional: true
+			rewards: [{
+				id: "4880224C5EA4B6DF"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "52532ABC9B75C8DC"
+				item: "hostilenetworks:sim_chamber"
+				type: "item"
+			}]
+			title: "&9Simulating Mobs"
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"3860782682D89DAE"
+				"34F0E007CE9976C0"
+			]
+			description: [
+				"Simulating mob kills will occasionally result in &6Predictions&r of that mob's type."
+				""
+				"Putting &6Mob Predictions&r into a &3Loot Fabricator&r will allow you to obtain one of various items related to that mob."
+				""
+				"Like &3Simulation Chambers&r, Loot Fabricators are &anot sided&r, accepting input and allowing extraction from &aall sides&r."
+			]
+			hide_until_deps_visible: true
+			id: "05473246F4302DF0"
+			rewards: [{
+				id: "0ACEE9540E9A1B70"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "5A6D2F648D91E395"
+				item: "hostilenetworks:loot_fabricator"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"3054D3CE8F49AB20"
+				"3AB0402B19DD5BA8"
+				"5C4E189A3E401566"
+			]
+			description: ["Something about their use in ae2 things..."]
+			hide_dependency_lines: true
+			id: "602612D7D9391D4C"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "6BB39823D4ED32BE"
+					item: "gtceu:mv_conveyor_module"
+					type: "item"
+				}
+				{
+					id: "6BC312ADCA6EE37F"
+					item: "gtceu:mv_electric_pump"
+					type: "item"
+				}
+				{
+					id: "3AC10D97B9F7F13A"
+					item: "gtceu:mv_robot_arm"
+					type: "item"
+				}
+				{
+					id: "726E1D0BFDB18840"
+					item: "gtceu:mv_fluid_regulator"
+					type: "item"
+				}
+			]
+			title: "MV Covers"
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["37D6FC8648ADD233"]
+			id: "34088AA67B081814"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "7F45541401CC2FD5"
+				item: "gtceu:mv_battery_buffer_16x"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"47094A5717952699"
+				"134AD7825E3324B4"
+				"68897FC5F720BB4F"
+				"6CA13253F18B4C43"
+			]
+			description: [
+				"This pack has &aSnad&r, which is simply a sand-like block that instantly grows sugar cane/cactus on top of it when it receives either a block update or a redstone update."
+				""
+				"The sugar cane it produces can be used as fuel for your boilers, and later you can even brew &9Biomass&r with it."
+				""
+				"This quest calls for a &aRedstone Clock&r because it updates Snad even on the fastest setting - vanilla Observer clocks pulse too quickly."
+				""
+				"To harvest the sugar cane, you can use a piston and an observer."
+				""
+				"For now, a &3Vacuum Chest&r should help keep the floor clean, and will cause less lag than Hoppers. A &aVoid Upgrade&r in a &6Storage Drawer&r will automatically delete any items that overflow the drawer's capacity, so it's a good way to ensure you don't crash your server from accumulating a massive sugar cane pile."
+			]
+			hide_until_deps_visible: true
+			icon: "snad:snad"
+			id: "05CD1E5E4196904F"
+			optional: true
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Yes, Snad."
+			tasks: [
+				{
+					id: "5C165C5AB8181D56"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "snad:red_snad"
+								}
+								{
+									Count: 1b
+									id: "snad:snad"
+								}
+							]
+						}
+					}
+					title: "Any Snad"
+					type: "item"
+				}
+				{
+					id: "2702ADEE8AABD50C"
+					item: "enderio:vacuum_chest"
+					type: "item"
+				}
+				{
+					id: "38846B69D0508221"
+					item: "redstoneclock:redstone_clock"
+					type: "item"
+				}
+				{
+					id: "5BC4757264D675A3"
+					item: "functionalstorage:void_upgrade"
+					type: "item"
+				}
+			]
+			title: "Snad"
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["64A63953631D1EC0"]
+			description: [
+				"Holding one of these reveals &6Travel Anchors&r in range."
+				""
+				"&7Right-click&r after aiming to warp to one, or point it anywhere and &7shift+right-click&r to teleport forward a short distance (works through walls)."
+				""
+				"These are powered with RF, and can be further enchanted through &bEnder IO&r's enchanting mechanics."
+				""
+				"The &6Pulsating Crystal&r will require an &3Autoclave&r."
+			]
+			icon: {
+				Count: 1
+				id: "enderio:staff_of_travelling"
+				tag: {
+					Energy: {
+						EnergyStored: 100000
+						MaxEnergyStored: 100000
+						MaxEnergyUse: 100000
+					}
+				}
+			}
+			id: "1AC3D9BCCD73C154"
+			rewards: [{
+				id: "09541C2E27557766"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "5DC34CBFECCE9F3D"
+				item: {
+					Count: 1
+					id: "enderio:staff_of_travelling"
+					tag: {
+						Energy: {
+							EnergyStored: 100000
+							MaxEnergyStored: 100000
+							MaxEnergyUse: 100000
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["528F5690AA67DFF2"]
+			description: ["Fluix can be made via in-world crafting, by dropping &6Redstone&r, &6Nether Quartz&r, and a &6Charged Certus Quartz Crystal&r in the same block of &9Water&r. Alternatively, there is a recipe that uses power in a &3Mixer&r."]
+			id: "269A800B029396F5"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "58DD09C66F44076F"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			title: "Fluix Crystals"
+			x: -12.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["34088AA67B081814"]
+			id: "4EC2E58F3ED24B9F"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "72DDDC28FBBA77E2"
+				item: "gtceu:mv_lathe"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["62675EC06B0B761E"]
+			id: "520832C0560CE2FC"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "1C5301D0CB9B84F4"
+				item: "gtceu:rose_gold_ingot"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"18E6BEF53C031F96"
+				"2FE5FA59C1AE49F4"
+			]
+			description: [
+				"These devices can help you build, swap blocks, destroy massive areas, or even copy-paste regions. You need the blocks you plan to paste in your inventory though; it doesn't make them from nothing."
+				""
+				"Also important to note is that it is compatible with &esome&r Tile Entities, as opposed to &bBuilding Gadgets&r which is mainly useful with simple blocks."
+				"{@pagebreak}"
+				"A very cool feature of this mod is how you can &7shift-right click&r an inventory with the &6Portable Spatial Cloner&r in your offhand and the tool will pull items from the inventory, 'connecting' it to the inventory."
+				""
+				"For example, if you &7shift-right click&r a chest full of &6Cobblestone&r with the Portable Spatial Cloner in your offhand, the tool will use Cobblestone from that chest to place blocks."
+				""
+				"By default, the context menu GUI is bound to &7Left Alt&r."
+			]
+			id: "20C038C5DEF961A7"
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "This pack has &bSpatial Tools Compatible&r."
+			tasks: [{
+				id: "728C68189F14129C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "spatialtoolscmp:portable_spatial_storage"
+							}
+							{
+								Count: 1b
+								id: "spatialtoolscmp:portable_spatial_cloner"
+							}
+							{
+								Count: 1b
+								id: "spatialtoolscmp:portable_spatial_replacer"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Pocket-sized pocket dimensions"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["269A800B029396F5"]
+			description: [
+				"Fluix is initially made via in-world crafting, by dropping &6Redstone&r, &6Nether Quartz&r, and a &6Charged Certus Quartz Crystal&r in the same block of &9Water&r. You'll see some sparks then the items will merge into a &6Fluix Crystal&r. Be sure to turn off any nearby item magnets/collectors or they might interrupt this crafting process. It also has a &3Mixer&r recipe."
+				""
+				"The &3Energy Acceptor&r converts GT power into AE power that Applied Energistics uses, in a 1 EU to 2 AE ratio. This power will be transmitted through adjacent full-block ME Network devices, as well as along all connected &6ME Cables&r and &6Quartz Fibers&r."
+				""
+				"Quartz Fibers are &emicroparts&r you can put between an ME Cable and any ME Network block or another ME Cable. This will allow transmission of AE power but not data, which is useful for having data-isolated ME Networks all sharing the same power source."
+				"{@pagebreak}"
+				"Applied Energistics 2 can be complicated for a new player, so it is recommended to either &l&3use the in-game guide&r &e(Press G while hovering over a compatible item)&r or a video as a supplement to this chapter if need be. "
+				""
+				"[\"\",{\"text\":\"You can also look at \"},{\"color\":\"blue\",\"underlined\":true,\"text\":\"Pansmith's guide to Applied Energistics 2\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"https://www.youtube.com/watch?v=u0ouTWgdcXk\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"text\":\"Click to copy to clipboard!\"}}},{\"text\":\". While written for the 1.12 version of AE2, most of the information is the exact same between the versions.\"}]"
+			]
+			icon: "ae2:energy_acceptor"
+			id: "6E4DE6F840E6C62F"
+			rewards: [
+				{
+					id: "50A6142F6E1B1410"
+					item: "kubejs:moni_nickel"
+					type: "item"
+				}
+				{
+					id: "06F0E38A114565A6"
+					item: "ae2:guide"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "5CF2FE5631E5471B"
+				item: "ae2:energy_acceptor"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6E4DE6F840E6C62F"]
+			description: [
+				"Normally, this block acts as a source of &echannels&r, but that mechanic is disabled by default in &5Monifactory&r."
+				""
+				"You don't have to make this to operate a network when channels are disabled, but if you do, &eyour network will consume less power&r than if it did not have a Controller. Plus, they look kind of cool."
+				""
+				"Food for thought."
+			]
+			id: "747A684D57D9188C"
+			rewards: [{
+				id: "3CDEDF219F9BE5DA"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.5d
+			subtitle: "The &aME Controller&r acts as the 'brain' and a bit of power storage for an &eME Network&r."
+			tasks: [{
+				id: "1B25E3FCFDEE4054"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "ME Controller"
+			x: -12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["747A684D57D9188C"]
+			description: [
+				"&6Level Emitters&r emit a redstone signal if there is above/below a certain amount of a selected item in the network that the Emitter is attached to. Not selecting an item will make the Emitter read the total amount of any item in the network"
+				""
+				"These are very useful for turning on/off machines using &6Machine Controllers&r."
+			]
+			id: "2CA6B1580E06B64F"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "12FDC9A45F80D6CD"
+				item: "ae2:level_emitter"
+				type: "item"
+			}]
+			x: -16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5C4E189A3E401566"]
+			description: [
+				"&6Pulsating Dust&r is a mysterious magical material that taps into the power of Ender. It has all sorts of strange (and potentially dangerous) applications, including the ability to make &6Pulsating Iron&r and &6Ender Pearls&r."
+				""
+				"Your first source of Pulsating Dust is &6Uraninite&r, which you can get from &6Uraninite Ore&r. Later on, you'll be able to produce Pulsating Dust by smelting &6Resonant Clathrates&r."
+			]
+			icon: "kubejs:pulsating_dust"
+			id: "5BAB659ED140BB53"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6394243324687080"
+					item: "kubejs:pulsating_dust"
+					type: "item"
+				}
+				{
+					id: "53229C2174B8D384"
+					item: "gtceu:uraninite_dust"
+					type: "item"
+				}
+			]
+			title: "Pulsating Dust"
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6CA13253F18B4C43"]
+			description: [
+				"Holding one of these reveals &6Travel Anchors&r in range."
+				""
+				"&7Right-click&r after aiming to warp to one, or point it anywhere and &7shift+right-click&r to teleport forward a short distance (works through walls)."
+				""
+				"These are powered with RF, and can be further enchanted through &bEnder IO&r's enchanting mechanics."
+				""
+				"The &6Pulsating Crystal&r will require an &3Autoclave&r."
+			]
+			icon: {
+				Count: 1
+				id: "enderio:staff_of_travelling"
+				tag: {
+					Energy: {
+						EnergyStored: 100000
+						MaxEnergyStored: 100000
+						MaxEnergyUse: 100000
+					}
+				}
+			}
+			id: "57D152F945D0DCCE"
+			rewards: [{
+				id: "69FF5390E663FC03"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "6455339593790CB6"
+				item: {
+					Count: 1
+					id: "enderio:staff_of_travelling"
+					tag: {
+						Energy: {
+							EnergyStored: 100000
+							MaxEnergyStored: 100000
+							MaxEnergyUse: 100000
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["5BAB659ED140BB53"]
+			description: ["If you can't find one otherwise, &6Ender Pearls&r can be crafted using Pulsating Dust and a &6Diamond&r in an &3Alloy Smelter&r."]
+			icon: "gtceu:pulsating_alloy_ingot"
+			id: "6CA13253F18B4C43"
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "A mysterious alloy, made from &6Pulsating Dust&r and &6Iron&r."
+			tasks: [
+				{
+					id: "01095202FDD27188"
+					item: "gtceu:pulsating_alloy_ingot"
+					type: "item"
+				}
+				{
+					id: "1F7C832D0C67BE41"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			title: "Pulsating Iron and Ender Pearls"
+			x: 4.75d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5C4E189A3E401566"]
+			description: [
+				"&aLV Batteries&r were very simple to make, but more effective forms of power storage will be more complex to build, so we'll need to lay the groundwork now."
+				""
+				"For the &6Antimony&r you'll need, smelt &6Stibnite Ore&r or process &6Tetrahedrite Ore&r and &6Realgar Ore&r."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:lv_canner"
+			id: "135C196203A78417"
+			rewards: [{
+				id: "5A5B2DA8F43DE220"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2D9DFF3E7D38653B"
+					item: "gtceu:lv_canner"
+					type: "item"
+				}
+				{
+					id: "38120462E678C7B4"
+					item: "gtceu:antimony_dust"
+					type: "item"
+				}
+				{
+					id: "1FCB8552E7E82D50"
+					item: "gtceu:battery_alloy_ingot"
+					type: "item"
+				}
+			]
+			title: "Canner"
+			x: 1.75d
+			y: -5.0d
+		}
+		{
+			dependencies: ["34088AA67B081814"]
+			description: [
+				"All this &9Phenol&r needed for MV circuits and all the &6Steel&r needed for everything else may be putting stress onto your coal supply, so it may be worth looking into building a &9Greenhouse&r, and converting &6Wood&r into &6Charcoal&r to help solve the issue."
+				""
+				"Providing it with &6Fertilizer&r will significantly increase its output."
+			]
+			id: "3A71D736AE5C17E2"
+			rewards: [{
+				id: "1FE4BFEFDB4C34FC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "64DDAB8716E84F19"
+				item: "gtceu:greenhouse"
+				type: "item"
+			}]
+			title: "&9Infiniter Wood"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"These devices can help you build, swap blocks, destroy massive areas, or even copy-paste regions. You need the blocks you plan to paste in your inventory though; it doesn't make them from nothing."
+				""
+				"Also important to note is that &eit can act wonky with Tile Entities&r, so it is mainly useful with simple blocks (it doesn't paste machine or hatch configuration, for example)."
+				"{@pagebreak}"
+				"A very cool feature of this mod is how you can &7shift-right click&r an inventory with any gadget (if you are using a &6Copy-Paste Gadget&r to do this, it must be on &ePaste&r mode) and the gadget will pull items from the inventory, 'connecting' the gadget to the inventory."
+				""
+				"For example, if you &7shift-right click&r a chest full of &6Cobblestone&r, the gadget will use Cobblestone from that chest to place blocks."
+				""
+				"By default, the config GUI is bound to &7G&r."
+			]
+			hide_dependency_lines: true
+			icon: "buildinggadgets2:gadget_building"
+			id: "2FE5FA59C1AE49F4"
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "This pack has &bBuilding Gadgets&r."
+			tasks: [{
+				id: "2482F4566E020556"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_building"
+							}
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_exchanging"
+							}
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_copy_paste"
+							}
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_cut_paste"
+							}
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_destruction"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Inspector Gadget"
+			x: -2.5d
+			y: 4.5d
 		}
 	]
 	title: "MV"

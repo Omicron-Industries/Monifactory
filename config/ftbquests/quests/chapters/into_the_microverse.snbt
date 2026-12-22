@@ -5,14 +5,8 @@
 	group: "18F0ED1F9A002C08"
 	icon: "kubejs:microminer_t1"
 	id: "68F29871402A6B1B"
-	order_index: 6
+	order_index: 7
 	quest_links: [
-		{
-			id: "6BC0B624457AB137"
-			linked_quest: "5F688F22A3DB2ADD"
-			x: -11.0d
-			y: -4.0d
-		}
 		{
 			id: "1DD08FD4D959B5DB"
 			linked_quest: "5F109188BE4D9767"
@@ -54,18 +48,9 @@
 			x: 6.0d
 			y: 1.75d
 		}
-		{
-			id: "11707078B274A023"
-			linked_quest: "638130DC8A2BF1C1"
-			shape: "hexagon"
-			size: 2.0d
-			x: 3.5d
-			y: 0.0d
-		}
 	]
 	quests: [
 		{
-			dependencies: ["5F688F22A3DB2ADD"]
 			description: ["{moni.quest.74FEF82CA2FB3D02.description1}"]
 			id: "791A3E430807334B"
 			rewards: [{
@@ -85,10 +70,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"004344AC70AE88F1"
-				"74FEF82CA2FB3D02"
-			]
 			description: [
 				"Used for Ultimate tier &bExtended Crafting&r."
 				""
@@ -110,7 +91,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["74FEF82CA2FB3D02"]
 			description: ["{moni.quest.718AF2C9476BE1F4.description1}"]
 			id: "17558212F50205EC"
 			rewards: [{
@@ -128,7 +108,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["01F946C4A4BF4FFE"]
 			description: ["{moni.quest.52B20235882063BF.description1}"]
 			id: "12E659E81CA26FD4"
 			rewards: [{
@@ -169,10 +148,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"648B1E09AA648798"
-				"1735403C8B0D3FAD"
-			]
 			description: [
 				"&9Phosphoric Acid&r is a key component of &6Luminessence&r, which will be used extensively for such things as &6Nether Stars&r, &6Lumium Blend&r, and &bExtended Crafting&r components."
 				""
@@ -210,7 +185,6 @@
 			y: -7.5d
 		}
 		{
-			dependencies: ["0E010F5348FC89BF"]
 			description: [
 				"&2Sulfuric Acid is mainly produced in a 3-step process:&r"
 				"-&6 Sulfur&o&r added to &9Oxygen&r to produce &9Sulfur Dioxide&r. &9SO₂&r also can come from treating certain &6Sulfur-containing Dusts&r with &9Oxygen&r in the EBF, or by processing &eNether Air&r."
@@ -251,7 +225,6 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["3BB7400C8BB392D9"]
 			description: ["{moni.quest.004344AC70AE88F1.description1}"]
 			id: "0B5E69CCEE5EEF5F"
 			rewards: [{
@@ -270,10 +243,6 @@
 			y: -7.5d
 		}
 		{
-			dependencies: [
-				"74FEF82CA2FB3D02"
-				"004344AC70AE88F1"
-			]
 			description: ["{moni.quest.56BAC68878E11DF4.description1}"]
 			id: "19BA29485FD6DE94"
 			rewards: [{
@@ -291,10 +260,6 @@
 			y: -10.5d
 		}
 		{
-			dependencies: [
-				"27692C4A58F1A183"
-				"52B20235882063BF"
-			]
 			description: ["{moni.quest.04475771966A92C3.description1}"]
 			id: "0C65C605A3E4BFBB"
 			rewards: [{
@@ -312,10 +277,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"04475771966A92C3"
-				"77582C534A994D7C"
-			]
 			description: ["{moni.quest.555BEBF7FD6012B7.description1}"]
 			id: "6ABEDE03701B8539"
 			rewards: [{
@@ -335,10 +296,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"27692C4A58F1A183"
-				"2181102841205407"
-			]
 			description: [
 				"This table allows you to craft 7x7 Extended Crafting Table recipes."
 				""
@@ -362,7 +319,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["56BAC68878E11DF4"]
 			description: [
 				"With the Advanced Crafting Table, you can now craft 5x5 recipes."
 				""
@@ -386,7 +342,6 @@
 			y: -10.5d
 		}
 		{
-			dependencies: ["718AF2C9476BE1F4"]
 			description: ["{moni.quest.27692C4A58F1A183.description1}"]
 			id: "581554D9CDD69329"
 			rewards: [{
@@ -404,7 +359,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["74FEF82CA2FB3D02"]
 			description: [
 				"You may have noticed that The End portals in Strongholds are disabled."
 				""
@@ -430,10 +384,7 @@
 			y: 2.75d
 		}
 		{
-			dependencies: [
-				"56FB624B384FFAF5"
-				"3000798ACA51BFDC"
-			]
+			dependencies: ["3000798ACA51BFDC"]
 			description: [
 				"&9Ender Air&r, collected from a &3Gas Collector&r, can be sent into the &3Vacuum Freezer&r to turn it into &9Liquid Ender Air&r."
 				""
@@ -466,13 +417,6 @@
 			y: 2.75d
 		}
 		{
-			dependencies: [
-				"2BD54071AD23C73C"
-				"4669C1DCEE4AA563"
-				"5EB185AD9BD0D069"
-				"4672EE66D51C32FF"
-				"24415A26E5A0FD72"
-			]
 			description: [
 				"With your Rocket built and fuel loaded, it's time for the prelaunch checklist."
 				""
@@ -505,7 +449,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["56FB624B384FFAF5"]
 			description: [
 				"Now that you've dealt with the dragon, seek the bedrock structure floating mid-air around the edge of the main island."
 				""
@@ -533,7 +476,6 @@
 			y: 2.75d
 		}
 		{
-			dependencies: ["193B7038EAB6EFA3"]
 			description: [
 				"A &9Tier One Rocket&r will be more than enough to reach the moon, and a launch pad will be needed to set the rocket on."
 				""
@@ -576,7 +518,6 @@
 			y: -8.5d
 		}
 		{
-			dependencies: ["193B7038EAB6EFA3"]
 			description: [
 				"Making yourself a space suit is the most important step towards your space adventures."
 				""
@@ -715,11 +656,7 @@
 			y: -8.5d
 		}
 		{
-			dependencies: [
-				"247F4985B9ACE568"
-				"2181102841205407"
-				"01CC71429CFCAE0B"
-			]
+			dependencies: ["01CC71429CFCAE0B"]
 			description: ["{moni.quest.193B7038EAB6EFA3.description1}"]
 			id: "21C2026D6584B9B4"
 			rewards: [{
@@ -756,7 +693,6 @@
 			y: -12.5d
 		}
 		{
-			dependencies: ["5E2489DE2E840738"]
 			description: ["Mix &9Oxygen&r and &9Dimethylhydrazine&r together to make &9Rocket Fuel&r. You can also mix &9Dinitrogen Tetroxide&r with &9Dimethylhydrazine&r for a greater yeild."]
 			icon: "gtceu:rocket_fuel_bucket"
 			id: "0B0B1E3D8DA010E6"
@@ -784,11 +720,6 @@
 			y: -7.5d
 		}
 		{
-			dependencies: [
-				"5DA5231489336B1B"
-				"374EB1BB1E2F6B9C"
-				"5878D53EB85F3881"
-			]
 			description: ["This needs an &6HV&r Chemical Reactor. &9Dimethylamine&r and &9Monochloramine&r combine together into &9Dimethylhydrazine&r. &2You can also combine Methanol, Ammonia, and Hypochlorous Acid."]
 			icon: "gtceu:dimethylhydrazine_bucket"
 			id: "2FA954B0C1086391"
@@ -817,7 +748,6 @@
 			y: -8.75d
 		}
 		{
-			dependencies: ["7A09229ACC000B09"]
 			description: [
 				"&9Hydrogen&r and &9Nitrogen&r combine together to make &9Ammonia&r in an &6HV&r Chemical Reactor."
 				""
@@ -849,7 +779,6 @@
 			y: -10.5d
 		}
 		{
-			dependencies: ["7A09229ACC000B09"]
 			description: [
 				"&9Water&r and &9Chlorine&r can be combined to make &9Hypochlorous Acid&r. If you add &9Mercury&r to catalyze the reaction, the yield is much better."
 				""
@@ -882,7 +811,6 @@
 			y: -10.5d
 		}
 		{
-			dependencies: ["7A09229ACC000B09"]
 			description: ["&9Oxygen&r, &9Hydrogen&r, and &6Carbon&r combine together in a &3Chemical Reactor&r to make &9Methanol&r."]
 			icon: "gtceu:methanol_bucket"
 			id: "7D196B55B3AD4DE1"
@@ -929,10 +857,7 @@
 			y: -12.5d
 		}
 		{
-			dependencies: [
-				"281C7940CD437B69"
-				"5F109188BE4D9767"
-			]
+			dependencies: ["5F109188BE4D9767"]
 			dependency_requirement: "one_completed"
 			description: [
 				"The Moon is a barren, lifeless rock… why did you want to come here?"
@@ -993,7 +918,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["7DE2C9292A09FC76"]
 			description: [
 				"This is your first &3Microverse Projector&r."
 				""
@@ -1099,10 +1023,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"7DE2C9292A09FC76"
-				"790E3275E88265E3"
-			]
 			dependency_requirement: "one_completed"
 			description: [
 				"Very fluxy."
@@ -1127,10 +1047,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"131EAE1541E9C780"
-				"6A8764DDD3489EE8"
-			]
 			dependency_requirement: "one_completed"
 			description: ["Place down a &6Waystone&r, set a memorable name (and enable &6Global&r if you want other players to access it), in order to be able to easily warp to that location, either using a &6Warp Scroll&r, a &6Warp Stone&r or a second Waystone."]
 			icon: "waystones:waystone"
@@ -1164,10 +1080,7 @@
 			y: -4.5d
 		}
 		{
-			dependencies: [
-				"77582C534A994D7C"
-				"53EC3831D66769CA"
-			]
+			dependencies: ["53EC3831D66769CA"]
 			description: [
 				"With access to &6Diamond Components&r, &3Auto Crafting Tables&r are now an option for automation of any size of crafting table - including 3x3."
 				""
@@ -1219,7 +1132,6 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["193B7038EAB6EFA3"]
 			description: [
 				"{moni.quest.4672EE66D51C32FF.description1}"
 				""
@@ -1262,7 +1174,6 @@
 			y: -8.5d
 		}
 		{
-			dependencies: ["281C7940CD437B69"]
 			description: [
 				"Now that you've been to the Moon, consider going to &6Other Planets&r."
 				""
@@ -1293,7 +1204,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["0C4E18B05F9E68DE"]
 			description: [
 				"&6Drilling Kits&r are required to send &9Microminers&r on a variety of missions. These are cheap, so make sure you &9always keep a stock of them&r."
 				""
@@ -1334,10 +1244,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"5B07A88C0BFF6586"
-				"4F572CA3678CB287"
-			]
 			description: [
 				"Now that you have your &3Microverse Projector&r, you will need to project a microverse for the &6microminers&r to use. This is done using &6Universe Creation Data&r and quite a bit of &6Quantum Flux&r."
 				""
@@ -1356,7 +1262,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["281C7940CD437B69"]
 			description: [
 				"If you wish to create an off-Earth base or otherwise conduct operations longer than a mining trip, &3Ad Astra&r offers a few machines that will be helpful or even necessary to your objective."
 				""

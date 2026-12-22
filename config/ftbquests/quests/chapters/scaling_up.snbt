@@ -1196,7 +1196,7 @@
 			icon: "gtceu:oil_bucket"
 			id: "6D434F3B0E720A5A"
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.75d
 			tasks: [
 				{
 					id: "1815999D66C3206E"
@@ -2722,82 +2722,6 @@
 			}]
 			title: "&2Large Turbines"
 			x: 9.0d
-			y: -11.0d
-		}
-		{
-			description: [
-				"&2Fluid Rigs will harvest fluids from underground fluid veins. Note that the fluid veins are simply simulated and don't exist in the world. &r"
-				""
-				"Shift-right-click while holding the &3Prospector's Scanner&r to set it to fluid mode, then right click it in order to see the type and amount of fluid underground and to check the depletion state of the vein. The first number represents the base amount of fluid extracted per second. You can also check the &eFluid Vein Information EMI&r page for information on where they spawn."
-				""
-				"In the &eOverworld&r, it can harvest: &9Oil, Light Oil, Heavy Oil, Raw Oil, Natural Gas&r"
-				"&6Salt Water&r is available as well, but only in Ocean biomes."
-				""
-				"In the &eNether&r: &eLava, Natural Gas&r"
-				""
-				"On the &eMoon&r: &9Deuterium, Helium-3&r"
-				""
-				"In the &eVoid&r: &9Oil, Raw Oil&r"
-				""
-				"As Fluid Rigs work, they will deplete the vein under them, reducing their yields. When a vein is depleted, it still yields a small amount of its fluid. The first tier of Fluid Rig takes &9100,000 operations&r to deplete a vein. Higher tier Fluid Rigs harvest fluids far faster and deplete veins slower."
-			]
-			icon: "gtceu:mv_fluid_drilling_rig"
-			id: "2F04FA8D3E15E375"
-			rewards: [{
-				id: "62433A6A37041DE1"
-				item: "kubejs:moni_dollar"
-				type: "item"
-			}]
-			size: 2.0d
-			tasks: [
-				{
-					id: "47671DF3041B45B2"
-					item: "gtceu:mv_fluid_drilling_rig"
-					type: "item"
-				}
-				{
-					count: 9L
-					id: "47241D10077393C2"
-					item: "gtceu:solid_machine_casing"
-					optional_task: true
-					type: "item"
-				}
-				{
-					count: 15L
-					id: "7B6BD324D68C5B7F"
-					item: "gtceu:steel_frame"
-					optional_task: true
-					type: "item"
-				}
-				{
-					disable_toast: true
-					id: "7B6551F5880BED06"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "moni:output_hatch"
-						}
-					}
-					optional_task: true
-					type: "item"
-				}
-				{
-					disable_toast: true
-					id: "2891E51789BADFAC"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "moni:energy_hatch"
-						}
-					}
-					optional_task: true
-					type: "item"
-				}
-			]
-			title: "&2Fluid Rig"
-			x: 3.0d
 			y: -11.0d
 		}
 		{

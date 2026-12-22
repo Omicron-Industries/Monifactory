@@ -141,8 +141,9 @@
 			]
 			id: "34876F54406B6A04"
 			progression_mode: "flexible"
-			size: 1.75d
+			size: 1.0d
 			tasks: [{
+				count: 4L
 				id: "1433B9815BA2C6F1"
 				item: "gtceu:lv_steam_turbine"
 				type: "item"
@@ -947,7 +948,7 @@
 				}
 			]
 			title: "&9Naquadah Reactor"
-			x: 2.75d
+			x: 4.25d
 			y: -1.0d
 		}
 		{
@@ -1090,7 +1091,7 @@
 				}
 			]
 			title: "&9Large Naquadah Reactor"
-			x: 5.5d
+			x: 6.0d
 			y: -1.0d
 		}
 		{
@@ -1191,7 +1192,7 @@
 				}
 			]
 			title: "&9Antimatter Collider"
-			x: 6.5d
+			x: 7.0d
 			y: -2.0d
 		}
 		{

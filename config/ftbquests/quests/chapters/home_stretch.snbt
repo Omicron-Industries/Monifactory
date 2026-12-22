@@ -5,7 +5,7 @@
 	group: "18F0ED1F9A002C08"
 	icon: "gtceu:infinity_ingot"
 	id: "457D17593A814D73"
-	order_index: 10
+	order_index: 11
 	quest_links: [
 		{
 			id: "54018A95BECC356C"
@@ -83,8 +83,8 @@
 			id: "09227387EDA8221C"
 			linked_quest: "19084E91F357C8C2"
 			size: 1.25d
-			x: -0.25d
-			y: 3.25d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			id: "7CCC9B0F9E2E68D8"

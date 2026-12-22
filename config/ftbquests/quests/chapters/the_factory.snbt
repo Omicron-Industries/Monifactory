@@ -7,7 +7,7 @@
 	group: "18F0ED1F9A002C08"
 	icon: "gtceu:electric_blast_furnace"
 	id: "2763DAD954E0EED8"
-	order_index: 4
+	order_index: 5
 	quest_links: [
 		{
 			id: "5B0F1DA574E0A141"
@@ -40,27 +40,12 @@
 			y: 11.75d
 		}
 		{
-			id: "18FF02BF416C114B"
+			id: "566A3F7779BA5379"
 			linked_quest: "715BC5C7DAC53B7B"
 			shape: "hexagon"
 			size: 2.0d
 			x: 8.0d
 			y: 4.0d
-		}
-		{
-			id: "178D2578F79BA2F8"
-			linked_quest: "491180694DA10086"
-			shape: "hexagon"
-			size: 2.0d
-			x: 6.25d
-			y: 6.75d
-		}
-		{
-			id: "1BD667B1076EDD5F"
-			linked_quest: "3D6BC54DBE665638"
-			shape: "hexagon"
-			x: 6.0d
-			y: 3.0d
 		}
 		{
 			id: "6E8F35B6CC447F93"
@@ -666,7 +651,6 @@
 		{
 			dependencies: [
 				"47094A5717952699"
-				"273F3F8DD6A3DCC5"
 				"134AD7825E3324B4"
 				"68897FC5F720BB4F"
 			]
@@ -683,7 +667,7 @@
 			]
 			hide_until_deps_visible: true
 			icon: "snad:snad"
-			id: "05CD1E5E4196904F"
+			id: "6725EDAF15E36759"
 			optional: true
 			shape: "hexagon"
 			subtitle: "Yes, Snad."
@@ -710,17 +694,17 @@
 					type: "item"
 				}
 				{
-					id: "2702ADEE8AABD50C"
+					id: "391F18CB45ADC136"
 					item: "enderio:vacuum_chest"
 					type: "item"
 				}
 				{
-					id: "38846B69D0508221"
+					id: "566D74928E4F2D0B"
 					item: "redstoneclock:redstone_clock"
 					type: "item"
 				}
 				{
-					id: "5BC4757264D675A3"
+					id: "60668ABD16315B48"
 					item: "functionalstorage:void_upgrade"
 					type: "item"
 				}
@@ -774,16 +758,16 @@
 				"Your first source of Pulsating Dust is &6Uraninite&r, which you can get from &6Uraninite Ore&r. Later on, you'll be able to produce Pulsating Dust by smelting &6Resonant Clathrates&r."
 			]
 			icon: "kubejs:pulsating_dust"
-			id: "2AC253B1E7B4CF77"
+			id: "30FC969331AC7871"
 			shape: "hexagon"
 			tasks: [
 				{
-					id: "16075D61BF7521ED"
+					id: "4773F01860D45829"
 					item: "kubejs:pulsating_dust"
 					type: "item"
 				}
 				{
-					id: "32D5A0CBBF2AFF25"
+					id: "7649611F3B722B82"
 					item: "gtceu:uraninite_dust"
 					type: "item"
 				}
@@ -793,20 +777,19 @@
 			y: 0.75d
 		}
 		{
-			dependencies: ["30EBD4E7BBFFEF2C"]
 			description: ["If you can't find one otherwise, &6Ender Pearls&r can be crafted using Pulsating Dust and a &6Diamond&r in an &3Alloy Smelter&r."]
 			icon: "gtceu:pulsating_alloy_ingot"
-			id: "64A63953631D1EC0"
+			id: "2A5E49FF968C8DD3"
 			shape: "hexagon"
 			subtitle: "A mysterious alloy, made from &6Pulsating Dust&r and &6Iron&r."
 			tasks: [
 				{
-					id: "4F8FFFF39943D4E2"
+					id: "204872869D9AE055"
 					item: "gtceu:pulsating_alloy_ingot"
 					type: "item"
 				}
 				{
-					id: "28F309299E45DEF0"
+					id: "2298C9BEF40FA648"
 					item: "minecraft:ender_pearl"
 					type: "item"
 				}
@@ -1050,10 +1033,7 @@
 			y: -0.25d
 		}
 		{
-			dependencies: [
-				"30EBD4E7BBFFEF2C"
-				"5BE3E37772FAF6CB"
-			]
+			dependencies: ["5BE3E37772FAF6CB"]
 			description: [
 				"&6&6String&r and &6Coal Dust&r can be baked together into &6Carbon Fiber Mesh&r in an &3Alloy Smelter&r."
 				""
@@ -1061,22 +1041,22 @@
 			]
 			hide_until_deps_visible: true
 			icon: "kubejs:pulsating_mesh"
-			id: "1F98D0CA93D24D31"
+			id: "06CC25662A359FB3"
 			optional: true
 			rewards: [{
-				id: "2AC371B6C9E51418"
+				id: "49A9D7CD6DB03127"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
 			tasks: [
 				{
-					id: "14D7A9FBB2F2219E"
+					id: "59B10AD6564BA57B"
 					item: "kubejs:pulsating_mesh"
 					type: "item"
 				}
 				{
-					id: "12B2ADD753AB66ED"
+					id: "64D65C27ECCB115C"
 					item: "gtceu:carbon_fiber_mesh"
 					type: "item"
 				}
@@ -1086,12 +1066,11 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["74B5CA5A48CE7B39"]
 			description: ["&6Dark Steel&r is made by alloying &6Obsidian&r and &6Steel&r together in an &3Alloy Smelter&r. Later, in &bMV&r, you can use &6Void Crystal&r instead of Obsidian."]
-			id: "365ED040C37B6C99"
+			id: "337D768B7311AADD"
 			shape: "hexagon"
 			tasks: [{
-				id: "0E04F46D74FB9B83"
+				id: "03444098DD1A95EF"
 				item: "gtceu:dark_steel_ingot"
 				type: "item"
 			}]
@@ -1199,14 +1178,14 @@
 				""
 				"Later, you can use a &3Rock Breaker&r at voltage &aHV&r or higher to make &6Obsidian&r without spending &6Lava&r!"
 			]
-			id: "05543F4B1272A156"
+			id: "704FF301F11EB893"
 			rewards: [{
-				id: "75B2172222286C86"
+				id: "273BE6837C466F13"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			tasks: [{
-				id: "44B9A4616C30BABA"
+				id: "65111397D3747667"
 				item: "minecraft:obsidian"
 				type: "item"
 			}]
@@ -1252,7 +1231,6 @@
 			y: 9.5d
 		}
 		{
-			dependencies: ["3BD20358F137E7C6"]
 			description: [
 				"The main purpose for this device is to turn &6Certus Quartz&r into &6Charged Certus Quartz&r."
 				""
@@ -1263,15 +1241,15 @@
 				"You can also easily automate charging by having hoppers input items from the top or sides, and pull items from the bottom."
 			]
 			icon: "ae2:charger"
-			id: "528F5690AA67DFF2"
+			id: "5ABC48D83C09A274"
 			rewards: [{
-				id: "39B98E7B529C60B6"
+				id: "2CC67154F2BF0633"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
 			tasks: [{
-				id: "64E6AFA09E242B4C"
+				id: "4983DEB70CEDEB8B"
 				item: "ae2:charger"
 				type: "item"
 			}]
@@ -1480,28 +1458,6 @@
 			y: 16.0d
 		}
 		{
-			dependencies: ["6A914B240E1A7BCB"]
-			description: [
-				"Another alloy."
-				""
-				"&2In EV Age, you can build an Alloy Blast Smelter which performs the recipe faster."
-			]
-			id: "4F4C4E594A7E9FB3"
-			rewards: [{
-				id: "1F6B10D814BA5D7F"
-				item: "kubejs:moni_nickel"
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [{
-				id: "476F4594DD7C4AF6"
-				item: "gtceu:vibrant_alloy_ingot"
-				type: "item"
-			}]
-			x: 2.25d
-			y: 17.0d
-		}
-		{
 			dependencies: ["3AB0402B19DD5BA8"]
 			description: [
 				"You might notice that these hulls can be made more cheaply in an &3Assembler&r, but you don't have that weird fluid. Don't worry, you'll be able to make that soon."
@@ -1692,7 +1648,7 @@
 				"- &lMachine Controller&r: Allows the enabling/disabling of machines or covers. Can also remove the ability of machines to pause themselves when out of power."
 			]
 			icon: "gtceu:shutter_module_cover"
-			id: "1A427A8CB43C8B59"
+			id: "21E2A07635922400"
 			min_width: 300
 			shape: "hexagon"
 			size: 2.0d
@@ -1814,10 +1770,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"273F3F8DD6A3DCC5"
-				"6E63E7FEC6EA7F63"
-			]
+			dependencies: ["6E63E7FEC6EA7F63"]
 			description: [
 				"&bLaserIO&r, like &bPipez&r, is an option for &6Item&r, and &9Fluid&r transport. Unlike Pipez, it it wireless up to &a10 blocks&r and has more configuration."
 				""
@@ -1825,21 +1778,21 @@
 			]
 			hide_until_deps_visible: true
 			icon: "laserio:laser_node"
-			id: "4F239316765C7CA1"
+			id: "1522AD124721C9B7"
 			optional: true
 			rewards: [
 				{
-					id: "733BCE50584B7FC8"
+					id: "005A4F5E5DB06922"
 					item: "kubejs:moni_nickel"
 					type: "item"
 				}
 				{
-					id: "576F8362A4A48428"
+					id: "19FF166203ACED3B"
 					item: "laserio:laser_wrench"
 					type: "item"
 				}
 				{
-					id: "4687EABAFD3E5842"
+					id: "1496629E9016B097"
 					item: {
 						Count: 1
 						ForgeCaps: {
@@ -1853,7 +1806,7 @@
 					type: "item"
 				}
 				{
-					id: "788E688147A8B83B"
+					id: "6FBC3F2953CAC424"
 					item: {
 						Count: 1
 						id: "patchouli:guide_book"
@@ -1868,13 +1821,13 @@
 			tasks: [
 				{
 					count: 4L
-					id: "7D0E23630A562F6A"
+					id: "3810C2821C2DCB27"
 					item: "laserio:laser_node"
 					type: "item"
 				}
 				{
 					count: 2L
-					id: "6DEB6911246BA1D9"
+					id: "1DC13ABBF91A9A3B"
 					item: "laserio:card_item"
 					type: "item"
 				}
@@ -2049,10 +2002,7 @@
 			y: 14.0d
 		}
 		{
-			dependencies: [
-				"64ABEB1EF9F81EA4"
-				"29A487F0BC43AAF9"
-			]
+			dependencies: ["64ABEB1EF9F81EA4"]
 			description: ["The &6Steam Foundry&r functions as 5.3 &7LV &3Alloy Smelters&r in parallel! It requires an input of &9Steam&r through a &eSteam Input Hatch&r, but it uses very little Steam, perfect for bulk crafting alloys or mold recipes."]
 			hide_until_deps_visible: true
 			icon: "steamadditions:steam_foundry"
@@ -2407,7 +2357,6 @@
 			y: 10.75d
 		}
 		{
-			dependencies: ["6A914B240E1A7BCB"]
 			description: [
 				"&eSuperconductor wires won't kill you when touched. In fact, you have to use Wires for Superconductors, because they don't even have cables!"
 				""
@@ -2476,10 +2425,7 @@
 			y: 11.25d
 		}
 		{
-			dependencies: [
-				"3BD20358F137E7C6"
-				"5BE3E37772FAF6CB"
-			]
+			dependencies: ["5BE3E37772FAF6CB"]
 			description: [
 				"Once you have obtained your first pieces of &6Dark Steel&r, travel to the &bNether&r becomes available."
 				""
@@ -2491,16 +2437,16 @@
 				"- &eLava&r and &eNatural Gas&r from &2Fluid Rigs&r"
 			]
 			hide_until_deps_visible: true
-			id: "4F704D16A44DA522"
+			id: "046998F774058DEF"
 			optional: true
 			rewards: [{
-				id: "446AEC958A7886BF"
+				id: "13391B0839A0C71E"
 				item: "kubejs:moni_nickel"
 				type: "item"
 			}]
 			shape: "hexagon"
 			tasks: [{
-				id: "3D23E8A6DA240F21"
+				id: "763FA877370A55F0"
 				item: "telepastries:nether_cake"
 				type: "item"
 			}]

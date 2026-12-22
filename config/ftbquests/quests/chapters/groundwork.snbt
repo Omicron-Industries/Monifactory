@@ -5,7 +5,7 @@
 	group: "18F0ED1F9A002C08"
 	icon: "gtceu:advanced_integrated_circuit"
 	id: "0E9D23BEF4A86E57"
-	order_index: 5
+	order_index: 6
 	quest_links: [
 		{
 			id: "746EFB585006CF0F"
@@ -13,21 +13,6 @@
 			shape: "hexagon"
 			x: 7.5d
 			y: -6.0d
-		}
-		{
-			id: "3E9C95D2B00EC0F3"
-			linked_quest: "6F32A8739D8E792A"
-			shape: "hexagon"
-			size: 2.0d
-			x: -3.25d
-			y: 4.5d
-		}
-		{
-			id: "083877192B2770D5"
-			linked_quest: "73C1AB31431B5C11"
-			shape: "hexagon"
-			x: 6.5d
-			y: 11.0d
 		}
 		{
 			id: "6DB017E9911300A9"
@@ -125,12 +110,6 @@
 			y: 4.25d
 		}
 		{
-			id: "649C7A73318ADD13"
-			linked_quest: "648B1E09AA648798"
-			x: 3.75d
-			y: 4.25d
-		}
-		{
 			id: "7561E446EE4A0E0F"
 			linked_quest: "6197C51E04761371"
 			shape: "hexagon"
@@ -144,33 +123,6 @@
 			shape: "hexagon"
 			x: 0.75d
 			y: 12.5d
-		}
-		{
-			id: "4CA98E8FC9082FA2"
-			linked_quest: "5F9C7FB40AD2640B"
-			x: 2.75d
-			y: -1.0d
-		}
-		{
-			id: "481713554AE262D9"
-			linked_quest: "31EE6E41F509A8CF"
-			shape: "hexagon"
-			x: -6.25d
-			y: -5.0d
-		}
-		{
-			id: "46C91BC7D1FBA463"
-			linked_quest: "3115EAF1F70A613E"
-			shape: "hexagon"
-			x: -5.5d
-			y: -4.25d
-		}
-		{
-			id: "6D8DCF46A3036C88"
-			linked_quest: "5C78349343BA40D7"
-			shape: "hexagon"
-			x: -8.0d
-			y: -2.0d
 		}
 	]
 	quests: [
@@ -410,7 +362,6 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["776199B37A19A592"]
 			description: [
 				"The &3Atomic Reconstructor&r is capable of reconstructing standard materials into special variants."
 				""
@@ -450,7 +401,6 @@
 			y: -11.0d
 		}
 		{
-			dependencies: ["5F688F22A3DB2ADD"]
 			description: [
 				"Vanilla enchanting mechanics are just so tedious. Don't you wish you could just make a specific enchant instead of grinding levels and rolling the dice?"
 				""
@@ -498,10 +448,6 @@
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"5567F5E5926664F4"
-				"1F7FD354C79771A1"
-			]
 			description: [
 				"&6Wafers&r are thin pieces of silicon cut from a &6Silicon Boule&r."
 				"Their primary purpose is engraving &6Circuit Wafers&r."
@@ -525,7 +471,6 @@
 			y: -7.5d
 		}
 		{
-			dependencies: ["2977E1AF13E42DCB"]
 			description: [
 				"Cuts things up."
 				""
@@ -555,11 +500,6 @@
 			y: -7.5d
 		}
 		{
-			dependencies: [
-				"5BC89A6032EC5EF5"
-				"21B917932F5B25BA"
-				"61FA0AACDF4AC11D"
-			]
 			description: [
 				"&6Circuit Wafers&r are batches of integrated circuits engraved onto a wafer of electronics-grade silicon."
 				""
@@ -593,7 +533,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["3781AD70E71CA0D7"]
 			description: [
 				"A &3Laser Engraver&r is used to engrave circuits onto &6Wafers&r."
 				""
@@ -616,7 +555,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["376EE785F4204FFE"]
 			description: [
 				"&2An expensive advanced component used in the construction of the MV Precision Laser Engraver and MV Circuit Assembler."
 				""
@@ -663,10 +601,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"061904A6FEED5B66"
-				"776199B37A19A592"
-			]
 			description: [
 				"&2A bit of Vanadium Steel is used for progression. It's also a very strong tool material."
 				""
@@ -876,10 +810,7 @@
 			y: -7.75d
 		}
 		{
-			dependencies: [
-				"3E51686E2DBD380F"
-				"0D6C8FFD01BE5C21"
-			]
+			dependencies: ["0D6C8FFD01BE5C21"]
 			description: [
 				"&9Phenol&r is produced as a byproduct from burning &6Coal&r or &6Logs&r in a &3Pyrolyse Oven&r."
 				""
@@ -920,7 +851,6 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["3E51686E2DBD380F"]
 			description: [
 				"&2Sodium Persulfate and Iron III Chloride&r are used to make cheaper &9Good Circuit Boards&r, as it cuts the Silver amount by a factor of four. They are also &9required&r to make &9Plastic Circuit Boards&r, and circuit boards afterwards."
 				""
@@ -963,11 +893,6 @@
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"785300684B1846B2"
-				"061904A6FEED5B66"
-				"776199B37A19A592"
-			]
 			description: [
 				"&6Stainless Steel&r will be your primary material for &6HV&r, in the same way that &6Aluminium&r was for MV and &6Steel&r was for LV."
 				""
@@ -1014,7 +939,6 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["2C6BEB5BBE5A91DC"]
 			description: [
 				"The &bMV&3 Assembler&r allows you to craft &6Medium Voltage Coils&r, and your &3Laser Engraver&r can make &6Ultra Low Power ICs&r with a &6Sapphire Lens&r."
 				""
@@ -1063,7 +987,6 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["5C78349343BA40D7"]
 			description: [
 				"&6Silicon&r in its solid form is required to produce &6Transistors&r, which are required for &6HV Circuits&r. Notice that the recipe for a &6Silicon Ingot&r calls for &d2,273 K&r. This is why we built &6Kanthal Coils&r earlier - &6Cupronickel Coils&r can't reach that temperature."
 				""
@@ -1085,10 +1008,6 @@
 			y: 0.5d
 		}
 		{
-			dependencies: [
-				"0002BA59214CE34A"
-				"417D97D9E3562F45"
-			]
 			description: [
 				"&6Transistors&r are semiconductors that can amplify or switch electrical signals and power. They're probably one of the most important inventions of the 20th century."
 				""
@@ -1258,7 +1177,6 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["2823D7B4C8F900CA"]
 			description: [
 				"With &6HV Machine Hulls&r made, you've made your first step towards &eHigh Voltage (HV)&r power machinery!"
 				""
@@ -1282,10 +1200,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"6169C04DF463502F"
-				"15E34DEC491FAB81"
-			]
+			dependencies: ["6169C04DF463502F"]
 			description: [
 				"With tier three circuits in hand, it's time to make a &3Distillation Tower&r, which gates petrochemistry and more advanced plastics like &6Epoxy&r."
 				""
@@ -1395,7 +1310,6 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["7641AE777370BE1A"]
 			description: [
 				"The &3Pyrolyse Oven&r can make more interesting products than just &9Phenol&r."
 				""
@@ -1448,7 +1362,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["153BDCAE4D1CC407"]
 			description: [
 				"&9Polyethylene (PE)&r is the most common category of plastic, made from polymers of &9Ethylene&r. Adding &9Oxygen&r in a &3Chemical Reactor&r recreates (with some artistic license) early accidental synthesis of Polyethylene."
 				""
@@ -1482,7 +1395,6 @@
 			y: 7.0d
 		}
 		{
-			dependencies: ["417D97D9E3562F45"]
 			description: ["&6Capacitors&r are devices that store electrical energy, which is useful for circuits. Not to be confused with &bEnder IO&r's capacitors&r, which enable and boost the performance of &bEnder IO&r machines."]
 			id: "2C624CDBDC0A8070"
 			rewards: [{
@@ -1508,7 +1420,6 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["15E34DEC491FAB81"]
 			description: [
 				"&2You can make HV Batteries like LV and MV ones, but there is a better option."
 				""
@@ -1531,10 +1442,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"15E34DEC491FAB81"
-				"6169C04DF463502F"
-			]
+			dependencies: ["6169C04DF463502F"]
 			description: ["&2The next tier of Assembler. This one can make quite a few nice things - check the surrounding quests."]
 			id: "69F9FC750562B1B0"
 			rewards: [{
@@ -1554,11 +1462,7 @@
 			y: 3.5d
 		}
 		{
-			dependencies: [
-				"616555E46F314F04"
-				"244F2CC5484A7B21"
-				"0C4E18B05F9E68DE"
-			]
+			dependencies: ["244F2CC5484A7B21"]
 			description: [
 				"&2With Silver, LPICs, NaK, and an HV Assembler, you can finally make HV Energy and Dynamo hatches."
 				""
@@ -1582,7 +1486,6 @@
 			y: 10.0d
 		}
 		{
-			dependencies: ["3E51686E2DBD380F"]
 			description: [
 				"&2Sodium Potassium is a mix of… take a guess."
 				""
@@ -1615,7 +1518,6 @@
 			y: 10.0d
 		}
 		{
-			dependencies: ["0C4E18B05F9E68DE"]
 			description: [
 				"&6Surface Mounted Devices&r, or &6SMD&rs for short, are &2more efficient ways to produce the Circuit components you've been making.&r"
 				""
@@ -1674,10 +1576,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"153BDCAE4D1CC407"
-				"10722CBC4DAD28F4"
-			]
 			description: [
 				"&9Vinyl Chloride&r is an industrial chemical made from chlorinating &9Ethylene&r (adding &9Chlorine&r at high temperature) in a &3Chemical Reactor&r. &9Ethane&r can be used as an alternative reagent."
 				""
@@ -1706,12 +1604,7 @@
 			y: 8.25d
 		}
 		{
-			dependencies: [
-				"48E83C38B37DFEE6"
-				"6D434F3B0E720A5A"
-				"648B1E09AA648798"
-				"5357A16B5BF62C96"
-			]
+			dependencies: ["6D434F3B0E720A5A"]
 			dependency_requirement: "one_completed"
 			description: [
 				"&9Ethylene&r is a hydrocarbon obtained from &9Oil Processing&r, or by dehydrating &9Ethanol&r with &9Sulfuric Acid&r in a &3Chemical Reactor&r. Choose a method that works for you:"
@@ -1771,7 +1664,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["5357A16B5BF62C96"]
 			description: [
 				"You can turn &6Plant Balls&r and other various &6sugary crops&r into &9Biomass&r with a &3Brewery&r. Biomass is the first step towards making Plastic in the form of &9Polyethylene&r."
 				""
@@ -1838,10 +1730,7 @@
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"5357A16B5BF62C96"
-				"5BE3E37772FAF6CB"
-			]
+			dependencies: ["5BE3E37772FAF6CB"]
 			description: [
 				"[\"\",{\"text\":\"This is an important part of a Processing Line. Visit the \"},{\"color\":\"yellow\",\"underlined\":true,\"text\":\"Renewable Production\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"055C0B43FE14258F\"}},{\"text\":\" tab to have more info, useful tips, and a visual representation of how to passively automate this.\"}]"
 				""
@@ -1867,7 +1756,6 @@
 			y: 5.25d
 		}
 		{
-			dependencies: ["5357A16B5BF62C96"]
 			description: [
 				"Your &3Chemical Reactors&r will be making a lot of different fluids. You'll need to manage the logistics of routing and storing all the different fluids you're automating."
 				""
@@ -1978,7 +1866,6 @@
 			y: 8.25d
 		}
 		{
-			dependencies: ["417D97D9E3562F45"]
 			description: [
 				"&oNote: This quest accepts any Super or Quantum Tank."
 				""
@@ -2052,10 +1939,6 @@
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"64F45D98FA48D834"
-				"73C1AB31431B5C11"
-			]
 			description: ["A pair of &6Double-Layer RF Capacitors&r combined with some &6Vibrant Alloy&r and &6Glowstone&r creates an &6Octadic RF Capacitor&r, which is a tier three &bEnder IO&r capacitor."]
 			id: "3CF3976A4A4F1256"
 			rewards: [{
@@ -2145,7 +2028,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["3E42B4AAA6D2A05B"]
 			description: ["Placing a &9Wireless Charger&r in an area that you frequent (such as where you do your crafting) will ensure that your RF-based items are always topped off on energy. &4Does not charge EU-based items!&r"]
 			hide_dependency_lines: true
 			id: "429EAE0FEA98CE89"
@@ -2268,7 +2150,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["1EBF9D9EADB7C451"]
 			description: [
 				"The &6NanoMuscle™ Suit&r is the best armor set you have available right now. It's useful even in Peaceful mode, since it nullifies fall damage."
 				""
@@ -2317,7 +2198,6 @@
 			y: 0.75d
 		}
 		{
-			dependencies: ["417D97D9E3562F45"]
 			description: ["&6Inductors&r, known as &2Small Coils&r in other versions of GregTech, are another circuit component you will need. For the best results, use &6Nickel Zinc Ferrite&r and &6Annealed Copper&r to make these. But depending on which setups you build first, you may not need to make many of the basic version over the SMD version."]
 			id: "183B3846CB759098"
 			shape: "hexagon"
@@ -2362,7 +2242,6 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["5C78349343BA40D7"]
 			description: [
 				"A more advanced type of &6Silicon Boule&r, formed by doping the &6Silicon&r crystal lattice with &6Phosphorus&r."
 				""
@@ -2420,7 +2299,6 @@
 			y: -12.5d
 		}
 		{
-			dependencies: ["3E42B4AAA6D2A05B"]
 			description: [
 				"This &3Personal Shrinking Device&r can grow or shrink your size."
 				""
