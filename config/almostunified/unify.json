@@ -124,7 +124,8 @@
   "ignoredItems": [],
   "ignoredRecipeTypes": [
     "cucumber:shaped_tag",
-    "minecraft:smelting"
+    "minecraft:smelting",
+    "minecraft:blasting"
   ],
   "ignoredRecipes": [],
   "itemsHidingJeiRei": true
