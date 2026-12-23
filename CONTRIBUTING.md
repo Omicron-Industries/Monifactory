@@ -85,7 +85,7 @@ Specifically, we are not looking for:
 ### Setting up a dev environment ###
 If this is your first time using github, see [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) on how to create a fork and clone it to your desktop.
 
-Inside the repo, inside `.vscode` folder, you will find a `moni.code-workspace`. Open it with [Visual Studio Code](https://code.visualstudio.com/download). Everything is configured for VSCode specifically, sorry.
+Inside the repo, inside `.vscode` folder, you will find a `moni.code-workspace`. Open it with [Visual Studio Code](https://code.visualstudio.com/download) or [VSCodium](https://vscodium.com/). Everything is configured for VSCode specifically, sorry.
 
 See the run configurations (the triangle+bug button at the left bar in VSCode), and launch the modpack. Running the game to test your changes is a core part of development. Good luck!
 
