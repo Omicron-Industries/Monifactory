@@ -90,7 +90,7 @@
 
 	[[sorting.containerOverrides]]
 		containerClass = "ironfurnaces.gui.furnaces.*"
-		sortRange = "0-45"
+		sortRange = ""
 
 	[[sorting.containerOverrides]]
 		containerClass = "com.direwolf20.justdirethings.client.screens.*"
